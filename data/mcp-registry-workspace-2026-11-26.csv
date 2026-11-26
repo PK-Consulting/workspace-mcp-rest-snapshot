@@ -1,0 +1,129 @@
+name,repository,packages,remote_urls,remote_run_by,status,published_at,collected_at
+ai.calendarmcp/server,https://github.com/Full-Vibe/calendarmcp-public,,https://calendarmcp.ai/api/mcp,third party,active,2026-05-20T07:09:04.298867Z,2026-11-26
+ai.smithery/faithk7-gmail-mcp,https://github.com/faithk7/gmail-mcp,,https://server.smithery.ai/@faithk7/gmail-mcp/mcp,third party,active,2025-09-14T13:42:20.134258Z,2026-11-26
+ai.smithery/mayla-debug-mcp-google-calendar2,https://github.com/mayla-debug/mcp-google-calendar2,,https://server.smithery.ai/@mayla-debug/mcp-google-calendar2/mcp,third party,active,2025-10-07T11:08:53.670394Z,2026-11-26
+ai.smithery/sebastianall1977-gmail-mcp,https://github.com/sebastianall1977/gmail-mcp,,https://server.smithery.ai/@sebastianall1977/gmail-mcp/mcp,third party,active,2025-09-29T13:55:24.480833Z,2026-11-26
+ai.thedrive/thedriveai,,,https://mcp.thedrive.ai/mcp,third party,active,2026-10-23T21:26:44.119669Z,2026-11-26
+ai.waystation/gmail,https://github.com/waystation-ai/mcp,,https://waystation.ai/gmail/mcp;https://waystation.ai/gmail/mcp/sse,third party,active,2025-09-09T14:46:07.96981Z,2026-11-26
+app.sheetsense/sheetsense,,,https://www.sheetsense.app/api/mcp,third party,active,2026-11-16T01:24:56.209126Z,2026-11-26
+app.tuper/sheets,,,https://mcp-sheets.tuper.app/mcp,third party,active,2026-11-02T03:25:39.366103Z,2026-11-26
+click.myagents/google-calendar,,,https://google-calendar.mcp.myagents.click/mcp,third party,active,2026-11-18T09:01:53.293552Z,2026-11-26
+click.myagents/google-drive,,,https://google-drive.mcp.myagents.click/mcp,third party,active,2026-11-18T09:01:53.840455Z,2026-11-26
+co.civai.nova/gmail-agent,,,https://nova.civai.co/mcp/agents/gmail-agent,third party,active,2026-09-21T03:17:14.308892Z,2026-11-26
+co.civai.nova/google-docs-agent,,,https://nova.civai.co/mcp/agents/google-docs-agent,third party,active,2026-09-21T03:17:16.463727Z,2026-11-26
+co.civai.nova/google-sheets-agent,,,https://nova.civai.co/mcp/agents/google-sheets-agent,third party,active,2026-09-21T03:17:18.437982Z,2026-11-26
+com.ctriolab/google-sheets,,,https://mcp.apify.com?tools=ctriolab/google-sheets-import-export,third party,active,2026-10-24T00:55:01.029184Z,2026-11-26
+com.foreverworks/google,https://github.com/foreverworks/mcps,npm:@foreverworks/mcp-google,,,active,2026-11-16T05:01:42.510214Z,2026-11-26
+com.insightfulpipe/google-sheets,https://github.com/Insightful-Pipe/google-sheets-mcp-server,,https://google-sheets.insightfulmcp.com/,third party,active,2026-10-21T01:17:00.959702Z,2026-11-26
+com.mambabuilt/mcp-google-sheets-import-export,https://github.com/mambalabsdev/mcp-google-sheets-import-export,npm:@mambalabsdev/mcp-google-sheets-import-export,,,active,2026-11-23T10:02:12.420551Z,2026-11-26
+com.mcparmory/google-drive,https://github.com/mcparmory/registry,pypi:mcparmory-google-drive;oci:ghcr.io/mcparmory/google-drive:1.0.2,,,active,2026-05-05T15:11:12.716826Z,2026-11-26
+com.mcparmory/google-gmail,https://github.com/mcparmory/registry,pypi:mcparmory-google-gmail;oci:ghcr.io/mcparmory/google-gmail:1.0.4,,,active,2026-05-12T11:30:54.181278Z,2026-11-26
+com.mcparmory/google-sheets,https://github.com/mcparmory/registry,pypi:mcparmory-google-sheets;oci:ghcr.io/mcparmory/google-sheets:1.0.3,,,active,2026-05-12T11:37:40.033519Z,2026-11-26
+com.mintmcp/gcal,https://github.com/mintmcp/servers,,https://gcal.mintmcp.com/mcp,third party,active,2025-09-09T19:49:54.013255Z,2026-11-26
+com.mintmcp/gmail,https://github.com/mintmcp/servers,,https://gmail.mintmcp.com/mcp,third party,active,2025-09-09T19:53:13.486381Z,2026-11-26
+com.pastesheet/google-sheets,https://github.com/199ocero/google-sheets-mcp,,https://pastesheet.com/mcp,third party,active,2026-07-13T02:09:37.392871Z,2026-11-26
+com.proscendia/google-workspace,,,https://google-mcp.proscendia.com/mcp,third party,active,2026-08-12T13:28:38.078009Z,2026-11-26
+com.pulsemcp/gmail,https://github.com/pulsemcp/mcp-servers,npm:gmail-workspace-mcp-server,,,active,2026-08-30T15:08:07.811368Z,2026-11-26
+com.pulsemcp/google-calendar,https://github.com/pulsemcp/mcp-servers,npm:google-calendar-workspace-mcp-server,,,active,2026-06-17T03:55:52.093035Z,2026-11-26
+com.pulsemcp/google-docs,https://github.com/pulsemcp/mcp-servers,npm:google-docs-workspace-mcp-server,,,active,2026-06-17T03:55:52.497277Z,2026-11-26
+com.renzojohnson/gmail-mcp,,npm:@renzo.johnson/gmail-mcp,,,active,2026-11-12T23:13:20.504799Z,2026-11-26
+com.renzojohnson/google-calendar-mcp,,npm:@renzo.johnson/google-calendar-mcp,,,active,2026-11-12T23:54:59.062765Z,2026-11-26
+com.renzojohnson/google-chat-mcp,,npm:@renzo.johnson/google-chat-mcp,,,active,2026-11-13T01:22:41.048182Z,2026-11-26
+com.renzojohnson/google-docs-mcp,,npm:@renzo.johnson/google-docs-mcp,,,active,2026-11-12T23:13:47.834393Z,2026-11-26
+com.renzojohnson/google-drive-mcp,,npm:@renzo.johnson/google-drive-mcp,,,active,2026-11-12T23:13:45.468024Z,2026-11-26
+com.renzojohnson/google-sheets-mcp,,npm:@renzo.johnson/google-sheets-mcp,,,active,2026-11-12T23:13:46.600087Z,2026-11-26
+com.renzojohnson/google-slides-mcp,,npm:@renzo.johnson/google-slides-mcp,,,active,2026-11-13T00:35:06.104166Z,2026-11-26
+com.renzojohnson/google-tasks-mcp,,npm:@renzo.johnson/google-tasks-mcp,,,active,2026-11-13T01:11:44.664246Z,2026-11-26
+com.renzojohnson/google-workspace-mcp,,npm:@renzo.johnson/google-workspace-mcp,,,active,2026-11-12T23:27:25.715685Z,2026-11-26
+com.sheetsfinance/sheetsfinance,,,https://data.sheetsfinance.com/mcp,third party,active,2026-11-03T07:47:53.735914Z,2026-11-26
+dev.shveik/agmail,,,https://agmail.shveik.dev/mcp,third party,deprecated,2026-10-07T02:06:02.624841Z,2026-11-26
+dev.wirecat/drive-cli,https://github.com/WireCatLabs/drive-cli,npm:@wirecat/drive-cli,,,active,2026-11-26T01:35:51.211177Z,2026-11-26
+dev.wirecat/gcal-cli,https://github.com/WireCatLabs/gcal-cli,npm:@wirecat/gcal-cli,,,active,2026-11-17T23:58:33.764779Z,2026-11-26
+eu.nordicmcp/google-mail,https://github.com/pefman/nordicmcp.eu,,https://nordicmcp.eu/mcp/google-mail/{token},third party,active,2026-08-16T20:07:09.721683Z,2026-11-26
+goog.workspace-developer/developer-tools,,,https://workspace-developer.goog/mcp,"Google, other",active,2025-10-15T15:22:33.648019Z,2026-11-26
+io.github.A1-x-Tech/mcp-google-calendar,https://github.com/A1-x-Tech/mcp-google-calendar,npm:@a1-x-tech/mcp-google-calendar,,,active,2026-11-21T17:53:39.573772Z,2026-11-26
+io.github.A1-x-Tech/mcp-google-chat,https://github.com/A1-x-Tech/mcp-google-chat,npm:mcp-google-chat,,,active,2026-11-04T22:24:27.005261Z,2026-11-26
+io.github.A1-x-Tech/mcp-google-docs,https://github.com/A1-x-Tech/mcp-google-docs,npm:@a1-x-tech/mcp-google-docs,,,active,2026-11-04T22:24:56.071486Z,2026-11-26
+io.github.A1-x-Tech/mcp-google-drive,https://github.com/A1-x-Tech/mcp-google-drive,npm:@a1-x-tech/mcp-google-drive,,,active,2026-11-04T22:25:03.289788Z,2026-11-26
+io.github.A1-x-Tech/mcp-google-gmail,https://github.com/A1-x-Tech/mcp-google-gmail,npm:mcp-google-gmail,,,active,2026-11-04T22:24:24.685098Z,2026-11-26
+io.github.A1-x-Tech/mcp-google-sheets,https://github.com/A1-x-Tech/mcp-google-sheets,npm:@a1-x-tech/mcp-google-sheets,,,active,2026-11-21T17:53:41.501282Z,2026-11-26
+io.github.A1-x-Tech/mcp-google-slides,https://github.com/A1-x-Tech/mcp-google-slides,npm:@a1-x-tech/mcp-google-slides,,,active,2026-11-04T22:25:24.779792Z,2026-11-26
+io.github.A1-x-Tech/mcp-google-tasks,https://github.com/A1-x-Tech/mcp-google-tasks,npm:mcp-google-tasks,,,active,2026-11-21T17:53:40.210477Z,2026-11-26
+io.github.aaronsb/google-workspace,https://github.com/aaronsb/google-workspace-mcp,npm:@aaronsb/google-workspace-mcp,,,active,2026-11-10T16:10:11.707321Z,2026-11-26
+io.github.adelaidasofia/google-workspace-mcp,https://github.com/adelaidasofia/google-workspace-mcp,mcpb:https://github.com/adelaidasofia/google-workspace-mcp/releases/download/v0.1.0/google-workspace-mcp.mcpb,,,active,2026-05-20T02:56:24.856223Z,2026-11-26
+io.github.AMMAR-62/mewcp-google-calendar,https://github.com/AStheTECH/mewcp-google-calendar,oci:docker.io/ammar62/mewcp-google-calendar:latest,,,active,2026-06-25T03:06:00.576676Z,2026-11-26
+io.github.aringad/google-workspace-mcp,https://github.com/aringad/google-workspace-mcp,pypi:google-workspace-admin-mcp,,,active,2026-02-13T16:23:26.552015Z,2026-11-26
+io.github.Artoxem/workspace-operator,https://github.com/Artoxem/workspace-operator,pypi:workspace-operator-mcp,,,active,2026-11-16T17:57:45.467436Z,2026-11-26
+io.github.ArtyMcLabin/Gmail-MCP-Server,https://github.com/ArtyMcLabin/Gmail-MCP-Server,npm:@artymclabin/gmail-mcp,,,active,2026-11-01T18:09:00.196966Z,2026-11-26
+io.github.atc07/sheets-mcp,https://github.com/atc07/sheets-mcp,npm:@sheetsmcp/server,,,active,2026-10-26T21:59:55.88196Z,2026-11-26
+io.github.bakissation/mcp-google-multi,https://github.com/bakissation/mcp-google-multi.git,npm:mcp-google-multi;oci:ghcr.io/bakissation/mcp-google-multi:6.9.0;mcpb:https://github.com/bakissation/mcp-google-multi/releases/download/v6.9.0/mcp-google-multi.mcpb,,,active,2026-11-23T19:49:22.663583Z,2026-11-26
+io.github.bepolabs/google-sheets,,,https://mcp.apify.com?tools=bepolabs/google-sheets,third party,active,2026-11-12T05:55:40.892197Z,2026-11-26
+io.github.BuilderIO/agent-native-calendar,https://github.com/BuilderIO/agent-native,,https://calendar.agent-native.com/mcp,third party,active,2026-09-10T00:51:26.775927Z,2026-11-26
+io.github.chrischall/gogcli-mcp-docs,https://github.com/chrischall/gogcli-mcp,npm:gogcli-mcp-docs,,,active,2026-11-09T13:17:22.189304Z,2026-11-26
+io.github.chrischall/gogcli-mcp-drive,https://github.com/chrischall/gogcli-mcp,npm:gogcli-mcp-drive,,,active,2026-11-09T13:17:22.378488Z,2026-11-26
+io.github.chrischall/gogcli-mcp-sheets,https://github.com/chrischall/gogcli-mcp,npm:gogcli-mcp-sheets,,,active,2026-11-09T13:17:22.762461Z,2026-11-26
+io.github.CloudCorpRecords/calendarport,https://github.com/CloudCorpRecords/calendarport,npm:@reneturcios/calendarport;oci:ghcr.io/cloudcorprecords/calendarport:0.1.0,,,active,2026-11-01T22:23:43.384497Z,2026-11-26
+io.github.CloudCorpRecords/driveport,https://github.com/CloudCorpRecords/driveport,npm:@reneturcios/driveport;oci:ghcr.io/cloudcorprecords/driveport:0.1.0,,,active,2026-11-01T22:16:25.587072Z,2026-11-26
+io.github.cunicopia-dev/multi-account-gmail-mcp,https://github.com/cunicopia-dev/gmail-mcp,pypi:multi-account-gmail-mcp,,,active,2026-06-26T02:20:34.000379Z,2026-11-26
+io.github.deciduus/calendar-mcp,https://github.com/deciduus/calendar-mcp,pypi:calendar-mcp-server,,,active,2026-09-05T11:09:22.812912Z,2026-11-26
+io.github.domdomegg/gmail-mcp,https://github.com/domdomegg/gmail-mcp.git,npm:gmail-mcp;npm:gmail-mcp,,,active,2026-07-27T16:56:02.003715Z,2026-11-26
+io.github.domdomegg/google-cal-mcp,https://github.com/domdomegg/google-calendar-mcp.git,npm:google-cal-mcp;npm:google-cal-mcp,,,active,2026-05-25T18:27:44.223599Z,2026-11-26
+io.github.domdomegg/google-documents-mcp,https://github.com/domdomegg/google-documents-mcp.git,npm:google-documents-mcp;npm:google-documents-mcp,,,active,2026-03-07T23:51:39.843239Z,2026-11-26
+io.github.domdomegg/google-drive-mcp,https://github.com/domdomegg/google-drive-mcp.git,npm:google-drive-mcp;npm:google-drive-mcp,,,active,2026-06-22T21:07:31.704314Z,2026-11-26
+io.github.domdomegg/google-sheets-mcp,https://github.com/domdomegg/google-sheets-mcp.git,npm:google-sheets-mcp;npm:google-sheets-mcp,,,active,2026-05-25T18:27:45.96649Z,2026-11-26
+io.github.dremok/gmail-agent,https://github.com/dremok/gmail-agent,pypi:gmail-agent,,,active,2026-10-11T22:07:50.692215Z,2026-11-26
+io.github.ebmurha/google-tasks-mcp,https://github.com/ebmurha/google-tasks-mcp,pypi:google-tasks-mcp,,,active,2026-05-22T01:34:05.616206Z,2026-11-26
+io.github.freema/mcp-gsheets,https://github.com/freema/mcp-gsheets,npm:mcp-gsheets,,,active,2026-11-23T21:07:15.763925Z,2026-11-26
+io.github.gigabrain-observer/google-docs-mcp-server,https://github.com/gigabrainobserver/google-docs-mcp-server,pypi:google-docs-mcp-server,,,active,2026-02-21T20:11:04.17505Z,2026-11-26
+io.github.girmmy/google-tasks,https://github.com/girmmy/google-tasks-mcp-server,npm:@girmmy/google-tasks-mcp-server,,,active,2026-09-10T18:30:41.950977Z,2026-11-26
+io.github.gx-55/multi-gmail-mcp,https://github.com/gx-55/multi-gmail-mcp,npm:multi-gmail-mcp,,,active,2026-04-27T20:55:01.926236Z,2026-11-26
+io.github.henilcalagiya/google-sheets-mcp,https://github.com/henilcalagiya/google-sheets-mcp,pypi:google-sheets-mcp,,,active,2025-09-11T05:56:37.07375Z,2026-11-26
+io.github.imkath/gmail-tidy-mcp,https://github.com/imkath/gmail-tidy-mcp,npm:gmail-tidy-mcp,,,active,2026-11-06T16:03:25.343773Z,2026-11-26
+io.github.infoinlet-marketplace/mcp-calendar,https://github.com/infoinlet-marketplace/marketplace,npm:@infoinlet/mcp-calendar,,,active,2026-05-29T13:29:30.626307Z,2026-11-26
+io.github.joshuawhite389/google-sheets-mcp,https://github.com/joshuawhite389/google-sheets-mcp,,https://oldjard--google-sheets-mcp.apify.actor/mcp,third party,active,2026-10-21T14:32:33.556657Z,2026-11-26
+io.github.langmail/caldav-mcp,https://github.com/langmail/caldav-mcp,npm:caldav-mcp,,,active,2026-11-26T08:07:28.463324Z,2026-11-26
+io.github.langmail/carddav-mcp,https://github.com/langmail/carddav-mcp,npm:carddav-mcp,,,active,2026-11-23T11:28:49.310888Z,2026-11-26
+io.github.langmail/imap-mcp,https://github.com/langmail/imap-mcp,npm:imap-mcp,,,active,2026-11-19T11:40:03.87946Z,2026-11-26
+io.github.langmail/langmail-mcp,https://github.com/langmail/langmail-mcp,npm:langmail-mcp,,,active,2026-11-17T15:13:09.204918Z,2026-11-26
+io.github.magurelabs/google-calendar,https://github.com/magurelabs/magoneai-mcp,oci:docker.io/magureai/mcp-google-calendar:2.0.0,,,active,2026-11-14T06:46:20.598482Z,2026-11-26
+io.github.magurelabs/google-gmail,https://github.com/magurelabs/magoneai-mcp,oci:docker.io/magureai/mcp-google-gmail:2.0.0,,,active,2026-11-14T06:46:21.161392Z,2026-11-26
+io.github.markswendsen-code/gmail,https://github.com/markswendsen-code/mcp-gmail,npm:@striderlabs/mcp-gmail,,,active,2026-03-09T14:26:34.538486Z,2026-11-26
+io.github.matiasbattocchia/google-mcp,https://github.com/matiasbattocchia/google-mcp,,https://g.mcp.openbsp.dev/mcp,third party,active,2026-01-25T18:46:12.714032Z,2026-11-26
+io.github.mcp-z/mcp-drive,,npm:@mcp-z/mcp-drive;npm:@mcp-z/mcp-drive,,,active,2026-11-21T20:49:52.346873Z,2026-11-26
+io.github.mcp-z/mcp-gmail,,npm:@mcp-z/mcp-gmail;npm:@mcp-z/mcp-gmail,,,active,2026-11-21T00:30:35.106739Z,2026-11-26
+io.github.mcp-z/mcp-sheets,,npm:@mcp-z/mcp-sheets;npm:@mcp-z/mcp-sheets,,,active,2026-11-22T15:00:12.208463Z,2026-11-26
+io.github.michaelrobertsutton/verified-googledocs-mcp,https://github.com/michaelrobertsutton/verified-googledocs-mcp,pypi:verified-googledocs-mcp,,,active,2026-06-16T12:11:08.933867Z,2026-11-26
+io.github.mindstone/mcp-server-google-workspace,https://github.com/mindstone/mcp-servers,npm:@mindstone/mcp-server-google-workspace,,,active,2026-11-24T21:20:48.474425Z,2026-11-26
+io.github.mkpoli/gmail-mcp,https://github.com/mkpoli/gmail-mcp,,,,active,2026-10-17T13:25:20.73968Z,2026-11-26
+io.github.mmedum/google-calendar-mcp,https://github.com/mmedum/google-calendar-mcp,mcpb:https://github.com/mmedum/google-calendar-mcp/releases/download/v5.2.0/google-calendar-mcp_5.2.0.mcpb,,,active,2026-11-19T09:35:28.261924Z,2026-11-26
+io.github.mmedum/google-chat-mcp,https://github.com/mmedum/google-chat-mcp,mcpb:https://github.com/mmedum/google-chat-mcp/releases/download/v9.2.0/google-chat-mcp_9.2.0.mcpb,,,active,2026-11-24T21:58:12.614912Z,2026-11-26
+io.github.mmedum/google-docs-mcp,https://github.com/mmedum/google-docs-mcp,mcpb:https://github.com/mmedum/google-docs-mcp/releases/download/v4.0.0/google-docs-mcp_4.0.0.mcpb,,,active,2026-11-20T19:50:59.607194Z,2026-11-26
+io.github.mmedum/google-drive-mcp,https://github.com/mmedum/google-drive-mcp,mcpb:https://github.com/mmedum/google-drive-mcp/releases/download/v3.3.2/google-drive-mcp_3.3.2.mcpb,,,active,2026-11-22T12:57:32.072498Z,2026-11-26
+io.github.mmedum/google-mail-mcp,https://github.com/mmedum/google-mail-mcp,mcpb:https://github.com/mmedum/google-mail-mcp/releases/download/v4.0.3/google-mail-mcp_4.0.3.mcpb,,,active,2026-11-16T21:58:01.039879Z,2026-11-26
+io.github.mmedum/google-sheets-mcp,https://github.com/mmedum/google-sheets-mcp,mcpb:https://github.com/mmedum/google-sheets-mcp/releases/download/v5.1.0/google-sheets-mcp_5.1.0.mcpb,,,active,2026-11-22T11:42:01.572861Z,2026-11-26
+io.github.moooonad/mcp-google-sheets-full,https://github.com/moooonad/mcp-google-sheets-full,npm:mcp-google-sheets-full,,,active,2026-05-23T00:51:25.301065Z,2026-11-26
+io.github.n24q02m/better-workspace-mcp,https://github.com/n24q02m/workspace,npm:@n24q02m/workspace;oci:docker.io/n24q02m/workspace:latest,,,active,2026-10-27T14:03:24.774456Z,2026-11-26
+io.github.n24q02m/workspace,https://github.com/n24q02m/workspace,npm:@n24q02m/workspace,,,active,2026-11-25T06:35:50.433338Z,2026-11-26
+io.github.Nero-Engine/google-sheets-export,,,https://mcp.apify.com/?tools=nerolabs/google-sheets-export,third party,active,2026-10-29T15:57:58.439184Z,2026-11-26
+io.github.optipub/gmail-postmaster-tools,https://github.com/optipub/gmail-postmaster-tools-mcp,mcpb:https://github.com/optipub/gmail-postmaster-tools-mcp/releases/download/v1.0.1/gmail-postmaster-tools.mcpb,,,active,2026-07-22T21:04:09.192777Z,2026-11-26
+io.github.PabloAlaniz/gsuite-sdk,https://github.com/PabloAlaniz/google-suite,pypi:gsuite-mcp,,,active,2026-11-25T04:18:29.029885Z,2026-11-26
+io.github.piotr-agier/google-drive-mcp,https://github.com/piotr-agier/google-drive-mcp,npm:@piotr-agier/google-drive-mcp,,,active,2026-09-25T05:54:04.55481Z,2026-11-26
+io.github.pipeworx-io/gmail,https://github.com/pipeworx-io/mcp-gmail,npm:@pipeworx/mcp-gmail,https://gateway.pipeworx.io/gmail/mcp,third party,active,2026-11-02T02:05:12.100353Z,2026-11-26
+io.github.pipeworx-io/google_calendar,https://github.com/pipeworx-io/mcp-google_calendar,npm:@pipeworx/mcp-google_calendar,https://gateway.pipeworx.io/google_calendar/mcp,third party,active,2026-11-02T02:06:03.576486Z,2026-11-26
+io.github.pipeworx-io/google_docs,https://github.com/pipeworx-io/mcp-google_docs,npm:@pipeworx/mcp-google_docs,https://gateway.pipeworx.io/google_docs/mcp,third party,active,2026-11-02T02:06:12.899012Z,2026-11-26
+io.github.pipeworx-io/google_drive,https://github.com/pipeworx-io/mcp-google_drive,npm:@pipeworx/mcp-google_drive,https://gateway.pipeworx.io/google_drive/mcp,third party,active,2026-11-02T02:06:23.076437Z,2026-11-26
+io.github.pipeworx-io/google_sheets,https://github.com/pipeworx-io/mcp-google_sheets,npm:@pipeworx/mcp-google_sheets,https://gateway.pipeworx.io/google_sheets/mcp,third party,active,2026-11-02T02:06:55.366397Z,2026-11-26
+io.github.psdgator/multi-gmail-account-mcp,https://github.com/psdgator/Multi-Gmail-Account-MCP,npm:multi-gmail-account-mcp,,,active,2026-10-26T11:40:55.128978Z,2026-11-26
+io.github.Servosity/google-workspace-mcp,https://github.com/servosity/msp-skills,mcpb:https://github.com/Servosity/msp-skills/releases/download/google-workspace-v0.1.10/google-workspace-mcp.mcpb,,,active,2026-11-14T09:12:07.095177Z,2026-11-26
+io.github.spase-scu/google-sheets-sync,https://github.com/spase-scu/extractlyspace-mcp,,https://mcp.apify.com?tools=extractlyspace/google-sheets-sync,third party,active,2026-11-25T21:36:41.796886Z,2026-11-26
+io.github.stanislawherjan1/gdocs-comments-mcp,https://github.com/stanislawherjan1/gdocs-comments-mcp,npm:gdocs-comments-mcp,,,active,2026-07-12T17:15:59.621293Z,2026-11-26
+io.github.takiguchi-yu/google-workspace-mcp,https://github.com/takiguchi-yu/google-workspace-mcp,npm:@takiguchi-yu/google-workspace-mcp-server,,,active,2026-03-14T04:40:27.387067Z,2026-11-26
+io.github.takiguchi-yu/google-workspace-mcp-server,https://github.com/takiguchi-yu/google-workspace-mcp-server,npm:@takiguchi-yu/google-workspace-mcp-server,,,active,2026-09-16T00:11:19.601667Z,2026-11-26
+io.github.taylorwilsdon/workspace-mcp,,pypi:workspace-mcp,,,active,2026-11-24T15:50:54.98904Z,2026-11-26
+io.github.us-all/google-drive,https://github.com/us-all/google-drive-mcp-server,npm:@us-all/google-drive-mcp,,,active,2026-06-19T03:59:27.466132Z,2026-11-26
+io.github.yeyo11/google-docs-mcp,https://github.com/yeyo11/google-docs-mcp,npm:@yeyo11/google-docs-mcp,,,active,2026-11-06T18:11:31.928173Z,2026-11-26
+io.github.YummyTastyCode/colab-drive-mcp,https://github.com/YummyTastyCode/colab-drive-mcp,pypi:colab-drive-mcp,,,active,2026-06-08T17:31:35.113441Z,2026-11-26
+io.github.zayansalman/gmail-attachments-mcp,https://github.com/zayansalman/gmail-attachments-mcp,pypi:gmail-attachments-mcp,,,active,2026-06-22T05:49:07.698165Z,2026-11-26
+io.github.zayansalman/google-drive-comments-mcp,https://github.com/zayansalman/google-drive-comments-mcp,pypi:google-drive-comments-mcp,,,active,2026-06-22T05:49:06.826608Z,2026-11-26
+io.github.zayansalman/google-drive-files-mcp,https://github.com/zayansalman/google-drive-files-mcp,pypi:google-drive-files-mcp,,,active,2026-06-22T05:50:20.975333Z,2026-11-26
+io.strunk/google-docs-comments,https://github.com/firstcrack-studio/strunk-plugin,,https://strunk.io/mcp,third party,active,2026-11-12T15:20:59.998851Z,2026-11-26

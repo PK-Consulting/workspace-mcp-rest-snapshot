@@ -1,0 +1,399 @@
+source,package,repository,project_group,products,rest_dependency,mirror,weekly_downloads,collected_at
+npm,@0pvalencia/google-documents-mcp,0pvalencia/google-workspace-mcp,npm:@0pvalencia/google-documents-mcp,Docs;Several products,google-auth-library;googleapis,no,68,2026-11-26
+npm,@a-bonus/google-docs-mcp,a-bonus/google-docs-mcp,npm:@a-bonus/google-docs-mcp,Gmail;Drive;Sheets;Docs,google-auth-library;googleapis,no,5755,2026-11-26
+npm,@afftar/gmail-mcp,afftarn/eqstack,npm:@afftar/gmail-mcp,Gmail,google-auth-library;googleapis,no,22,2026-11-26
+npm,@alankyshum/mcp-gdrive,alankyshum/mcp-gdrive,npm:@isaacphi/mcp-gdrive,Drive;Sheets,@google-cloud/local-auth;googleapis,no,10,2026-11-26
+npm,@alanse/mcp-server-google-workspace,alanse-inc/mcp-server-google-workspace,npm:@alanse/mcp-server-google-workspace,Drive;Calendar;Sheets;Docs;Several products,@google-cloud/local-auth;googleapis,no,582,2026-11-26
+npm,@alanxchen/google-workspace-mcp,,npm:@alanxchen/google-workspace-mcp,Gmail;Several products,googleapis,no,331,2026-11-26
+npm,@alvincrave/gtasks-mcp,alvinjchoi/gtasks-mcp,npm:@alvincrave/gtasks-mcp,Tasks,@google-cloud/local-auth;google-auth-library;googleapis,no,121,2026-11-26
+npm,@antidrift/mcp-calendar,probeo-io/antidrift,npm:@antidrift/mcp-google,Calendar,googleapis,no,52,2026-11-26
+npm,@antidrift/mcp-drive,probeo-io/antidrift,npm:@antidrift/mcp-google,Drive;Sheets;Docs,googleapis,no,46,2026-11-26
+npm,@antidrift/mcp-gmail,probeo-io/antidrift,npm:@antidrift/mcp-google,Gmail,googleapis,no,54,2026-11-26
+npm,@antidrift/mcp-google,probeo-io/antidrift,npm:@antidrift/mcp-google,Gmail;Drive;Calendar;Sheets;Docs;Several products,googleapis,no,64,2026-11-26
+npm,@ark7/google-drive-mcp,piotr-agier/google-drive-mcp,npm:@piotr-agier/google-drive-mcp,Drive;Sheets;Docs;Slides;Several products,google-auth-library;googleapis,no,66,2026-11-26
+npm,@armoryworks/drive-mcp,armoryworks/drive-mcp,npm:@armoryworks/drive-mcp,Drive;Sheets;Docs,google-auth-library;googleapis,no,21,2026-11-26
+npm,@arthur_kim/google-sheets-mcp,arthur_kim/google-sheets-mcp,npm:@arthur_kim/google-sheets-mcp,Sheets,googleapis,no,11,2026-11-26
+npm,@artymclabin/gmail-mcp,artymclabin/gmail-mcp-server,npm:@artymclabin/gmail-mcp,Gmail,google-auth-library;googleapis,no,685,2026-11-26
+npm,@ashokpokharel977/mcp-server-gsuite,ashokpokharel977/mcp-gsuite,npm:@ashokpokharel977/mcp-server-gsuite,Drive;Several products,@google-cloud/local-auth;@googleapis/sheets;googleapis,no,15,2026-11-26
+npm,@automate-army/google-calendar-mcp,nspady/google-calendar-mcp,npm:@cocal/google-calendar-mcp,Calendar,@google-cloud/local-auth;google-auth-library;googleapis,no,33,2026-11-26
+npm,@bdmarvin/mcp-server-memory,,npm:@bdmarvin/mcp-server-memory,Drive,google-auth-library;googleapis,no,18,2026-11-26
+npm,@beatmaster/google-sheets-mcp,,npm:@beatmaster/google-sheets-mcp,Sheets,googleapis,no,25,2026-11-26
+npm,@bkcarlos/email-mcp,bkcarlos/email-mcp,npm:@marlinjai/email-mcp,Gmail,google-auth-library;googleapis,no,33,2026-11-26
+npm,@blackwings-dev/gmail-multi-mcp,blackwings-dev/gmail-multi-mcp,npm:@blackwings-dev/gmail-multi-mcp,Gmail;Drive;Calendar;Several products,@googleapis/calendar;@googleapis/drive;@googleapis/gmail;@googleapis/people,no,58,2026-11-26
+npm,@boom-10/google-calendar-mcp,boom-10/google-calendar-mcp,npm:@boom-10/google-calendar-mcp,Calendar,googleapis,no,23,2026-11-26
+npm,@botrun/mcp-google-drive,botrun/mcp-google-drive,npm:@botrun/mcp-google-drive,Drive;Sheets;Docs,googleapis,no,1326,2026-11-26
+npm,@brainwavesio/google-docs-mcp,brainwavesio/google-docs-mcp,npm:@brainwavesio/google-docs-mcp,Drive;Sheets;Docs,google-auth-library;googleapis,no,17,2026-11-26
+npm,@brandcast_app/google-tasks-mcp,brandcast-signage/tasks-mcp-server,npm:@brandcast_app/google-tasks-mcp,Tasks,googleapis,no,31,2026-11-26
+npm,@cablate/mcp-gmail,cablate/mcp-gmail,npm:@cablate/mcp-gmail,Gmail,google-auth-library;googleapis,no,22,2026-11-26
+npm,@cablate/mcp-google-calendar,cablate/mcp-google-calendar,npm:@cablate/mcp-google-calendar,Calendar,@google-cloud/local-auth;googleapis,no,29,2026-11-26
+npm,@cl0ud95/google-workspace-mcp,,npm:@cl0ud95/google-workspace-mcp,Gmail;Drive;Several products,googleapis,no,57,2026-11-26
+npm,@cocal/google-calendar-mcp,nspady/google-calendar-mcp,npm:@cocal/google-calendar-mcp,Calendar,google-auth-library;googleapis,no,8274,2026-11-26
+npm,@coretext-ai/public-gsuite-mcp-d495ced0-92b0-4d0e-ad89-f27c9e31f4f9,coretext-ai/public-gsuite-mcp,npm:@coretext-ai/public-gsuite-mcp-d495ced0-92b0-4d0e-ad89-f27c9e31f4f9,Gmail;Drive;Calendar;Several products,google-auth-library;googleapis,no,14,2026-11-26
+npm,@coretext-ai/public-gsuite-mcp-server-d495ced0-92b0-4d0e-ad89-f27c9e31f4f9,coretext-ai/public-gsuite-mcp-server,npm:@coretext-ai/public-gsuite-mcp-d495ced0-92b0-4d0e-ad89-f27c9e31f4f9,Gmail;Drive;Calendar;Several products,google-auth-library;googleapis,no,6,2026-11-26
+npm,@coretext-ai/qa-gsuite-f47ac10b-58cc-4372-a567-0e02b2c3d479,coretext-ai/gsuite-mcp-server,npm:@coretext-ai/qa-gsuite-f47ac10b-58cc-4372-a567-0e02b2c3d479,Gmail;Drive;Calendar;Several products,google-auth-library;googleapis,no,7,2026-11-26
+npm,@cristiano-morgante/gmail-mcp-manager,simplify-technology/gmail-mcp-manager,npm:@cristiano-morgante/gmail-mcp-manager,Gmail,google-auth-library;googleapis,no,20,2026-11-26
+npm,@d-mato/gmail-mcp,d-mato/gmail-mcp,npm:@d-mato/gmail-mcp,Gmail,googleapis,no,31,2026-11-26
+npm,@danielrosehill/google-workspace-mcp,danielrosehill/google-workspace-mcp,npm:@danielrosehill/google-workspace-mcp,Gmail;Drive;Calendar;Sheets;Docs;Slides;Several products,google-auth-library;googleapis,no,55,2026-11-26
+npm,@dasasian/gdocs-mcp,dasasian/gdocs-mcp,npm:@dasasian/gdocs-mcp,Drive;Docs,google-auth-library;googleapis,no,84,2026-11-26
+npm,@dav23/google-mcp,vakharwalad23/google-mcp,npm:@dav23/google-mcp,Gmail,googleapis,no,64,2026-11-26
+npm,@demitycho/google-workspace-mcp,,npm:@cl0ud95/google-workspace-mcp,Gmail;Drive;Several products,googleapis,no,19,2026-11-26
+npm,@dev-hitesh-gupta/gmail-mcp-server,dev-hitesh-gupta/gmail-mcp-server,npm:@dev-hitesh-gupta/gmail-mcp-server,Gmail,googleapis,no,62,2026-11-26
+npm,@dguido/google-workspace-mcp,dguido/google-workspace-mcp,npm:@dguido/google-workspace-mcp,Gmail;Drive;Calendar;Sheets;Docs;Slides;Several products,google-auth-library;googleapis,no,485,2026-11-26
+npm,@dongtran/google-calendar-mcp,dongitran/google-calendar-mcp,npm:@cocal/google-calendar-mcp,Calendar,@google-cloud/local-auth;google-auth-library;googleapis,no,17,2026-11-26
+npm,@emaxlele/google-drive-mcp,emaxlele/google-drive-mcp,npm:@piotr-agier/google-drive-mcp,Drive;Sheets;Docs;Slides;Several products,@google-cloud/local-auth;google-auth-library;googleapis,no,14,2026-11-26
+npm,@emit-ia/gdrive-mcp-server,emit-ia/gdrive-mcp,npm:@emit-ia/gdrive-mcp-server,Gmail;Drive;Several products,googleapis,no,9,2026-11-26
+npm,@enterpret/google-calendar-mcp,aavaz-ai/google-calendar-mcp,npm:@enterpret/google-calendar-mcp,Calendar,@googleapis/calendar;google-auth-library,no,272,2026-11-26
+npm,@fadeaway-ai/gmail-mcp-server,fadeaway-ai/gmail-mcp-server,npm:@fadeaway-ai/gmail-mcp-server,Gmail,googleapis,no,16,2026-11-26
+npm,@fastmcp-me/mcp-google-calendar-am2rican5,fastmcp-me/mcp-google-calendar-am2rican5,npm:mcp-google-calendar,Calendar,@google-cloud/local-auth;googleapis,no,7,2026-11-26
+npm,@franciscpd/calendar-mcp-server,franciscpd/mcp-server-calendar,npm:@franciscpd/calendar-mcp-server,Calendar,google-auth-library;googleapis,no,227,2026-11-26
+npm,@franciscpd/drive-mcp-server,franciscpd/mcp-server-drive,npm:@franciscpd/drive-mcp-server,Drive;Sheets;Docs;Slides,google-auth-library;googleapis,no,21,2026-11-26
+npm,@franciscpd/gmail-mcp-server,franciscpd/mcp-server-gmail,npm:@franciscpd/gmail-mcp-server,Gmail,google-auth-library;googleapis,no,33,2026-11-26
+npm,@geobio/google-workspace-server,,npm:@geobio/google-workspace-server,Several products,@google-cloud/local-auth;googleapis,no,67,2026-11-26
+npm,@george43g/gmail-mcp,george43g/gmail-mcp,npm:@george43g/gmail-mcp,Gmail,google-auth-library;googleapis,no,14,2026-11-26
+npm,@girmmy/google-tasks-mcp-server,girmmy/google-tasks-mcp-server,npm:@girmmy/google-tasks-mcp-server,Tasks,google-auth-library;googleapis,no,121,2026-11-26
+npm,@goforgeit/mcp-google-workspace,,npm:@goforgeit/mcp-google-workspace,Gmail;Several products,googleapis,no,14,2026-11-26
+npm,@gongrzhe/server-calendar-autoauth-mcp,gongrzhe/server-calendar-autoauth-mcp,npm:@gongrzhe/server-calendar-autoauth-mcp,Calendar,googleapis,no,432,2026-11-26
+npm,@gongrzhe/server-gmail-autoauth-mcp,gongrzhe/server-gmail-autoauth-mcp,npm:@gongrzhe/server-gmail-autoauth-mcp,Gmail,google-auth-library;googleapis,no,18937,2026-11-26
+npm,@gongrzhe/server-gmail-mcp,gongrzhe/server-gmail-autoauth-mcp,npm:@gongrzhe/server-gmail-autoauth-mcp,Gmail,google-auth-library;googleapis,no,20,2026-11-26
+npm,@gongrzhe/server-gmail-mcp-cloud,gongrzhe/server-gmail-autoauth-mcp,npm:@gongrzhe/server-gmail-autoauth-mcp,Gmail,google-auth-library;googleapis,no,12,2026-11-26
+npm,@gonzih/mcp-google-calendar-sa,,npm:@gonzih/mcp-google-calendar-sa,Calendar,googleapis,no,18,2026-11-26
+npm,@gpwork4u/google-sheets-mcp,gpwork4u/google-sheets-mcp,npm:@gpwork4u/google-sheets-mcp,Sheets,@google-cloud/local-auth;googleapis,no,14,2026-11-26
+npm,@gpwork4u/server-gmail-autoauth-mcp,gpwork4u/server-gmail-autoauth-mcp,npm:@gongrzhe/server-gmail-autoauth-mcp,Gmail,google-auth-library;googleapis,no,2,2026-11-26
+npm,@grabow/safe-gmail-mcp,,npm:@grabow/safe-gmail-mcp,Gmail,google-auth-library;googleapis,no,25,2026-11-26
+npm,@hachiai/mcp-gmail,hachiai/mcp-gmail,npm:@gongrzhe/server-gmail-autoauth-mcp,Gmail,google-auth-library;googleapis,no,22,2026-11-26
+npm,@hachiai/mcp-google-drive,hachiai/mcp-google-drive,npm:@piotr-agier/google-drive-mcp,Drive;Sheets;Docs;Slides;Several products,@google-cloud/local-auth;google-auth-library;googleapis,no,430,2026-11-26
+npm,@heyyang/mcp-google-sheets,yangchoi/mcp-google-sheets,npm:@heyyang/mcp-google-sheets,Sheets;Several products,googleapis,no,23,2026-11-26
+npm,@hydrochlorix/googledrive-mcp-server,hydrochlorix/googledrive-mcp-server,npm:@hydrochlorix/googledrive-mcp-server,Drive,googleapis,no,28,2026-11-26
+npm,@ibarcarty/mcp-server-google-drive,ibarcarty/mcp-server-google-drive,npm:@ibarcarty/mcp-server-google-drive,Drive;Calendar;Sheets;Docs;Slides;Several products,google-auth-library;googleapis,no,89,2026-11-26
+npm,@ideadesignmedia/gcal-mcp,,npm:@ideadesignmedia/gcal-mcp,Calendar,googleapis,no,19,2026-11-26
+npm,@ideadesignmedia/gmail-mcp,,npm:@ideadesignmedia/gmail-mcp,Gmail,googleapis,no,13,2026-11-26
+npm,@iflow-mcp/ejb503-systemprompt-mcp-gmail,ejb503/systemprompt-mcp-gmail,npm:systemprompt-mcp-gmail,Gmail,google-auth-library;googleapis,yes,10,2026-11-26
+npm,@iflow-mcp/gdrive-mcp-server,,npm:@oppie-ai/mcp-gdrive,Drive,@google-cloud/local-auth;googleapis,yes,15,2026-11-26
+npm,@iflow-mcp/gmail-manager-mcp,muammar-yacoob/gmail-manager-mcp,npm:@spark-apps/gmail-manager-mcp,Gmail,google-auth-library;googleapis,yes,7,2026-11-26
+npm,@iflow-mcp/gmail-mcp,shinzo-labs/gmail-mcp,npm:@shinzolabs/gmail-mcp,Gmail,google-auth-library;googleapis,yes,10,2026-11-26
+npm,@iflow-mcp/gmail-mcp-server,gongrzhe/server-gmail-autoauth-mcp,npm:@gongrzhe/server-gmail-autoauth-mcp,Gmail,google-auth-library;googleapis,yes,8,2026-11-26
+npm,@iflow-mcp/google-calendar-mcp,nspady/google-calendar-mcp,npm:@cocal/google-calendar-mcp,Calendar,@google-cloud/local-auth;google-auth-library;googleapis,yes,10,2026-11-26
+npm,@iflow-mcp/google-docs-mcp,,npm:@iflow-mcp/google-docs-mcp,Docs,google-auth-library;googleapis,yes,7,2026-11-26
+npm,@iflow-mcp/google-workspace-mcp,,npm:@iflow-mcp/google-workspace-mcp,Several products,google-auth-library;googleapis,yes,11,2026-11-26
+npm,@iflow-mcp/google-workspace-mcp-server,,npm:@geobio/google-workspace-server,Several products,@google-cloud/local-auth;googleapis,yes,11,2026-11-26
+npm,@iflow-mcp/google-workspace-server,,npm:@geobio/google-workspace-server,Several products,@google-cloud/local-auth;googleapis,yes,13,2026-11-26
+npm,@iflow-mcp/gsuite-mcp,,npm:@geobio/google-workspace-server,Several products,@google-cloud/local-auth;googleapis,yes,9,2026-11-26
+npm,@iflow-mcp/isaacphi-mcp-gdrive,isaacphi/mcp-gdrive,npm:@isaacphi/mcp-gdrive,Drive;Sheets,@google-cloud/local-auth;googleapis,yes,9,2026-11-26
+npm,@iflow-mcp/j3k0-mcp-gmail,,npm:@iflow-mcp/mcp-google-workspace,Gmail,googleapis,yes,11,2026-11-26
+npm,@iflow-mcp/markelaugust74-mcp-google-calendar,,npm:@tobedoit/google-calendar-mcp,Calendar,googleapis,yes,10,2026-11-26
+npm,@iflow-mcp/mcp-gdrive,isaacphi/mcp-gdrive,npm:@isaacphi/mcp-gdrive,Drive;Sheets,@google-cloud/local-auth;googleapis,yes,9,2026-11-26
+npm,@iflow-mcp/mcp-google-tasks,,npm:@iflow-mcp/mcp-google-tasks,Tasks,google-auth-library;googleapis,yes,13,2026-11-26
+npm,@iflow-mcp/mcp-google-workspace,,npm:@iflow-mcp/mcp-google-workspace,Several products,googleapis,yes,14,2026-11-26
+npm,@iflow-mcp/rickyyy1116-youtube-sheets-server,rickyyy1116/mcp-youtube-sheets,npm:@iflow-mcp/rickyyy1116-youtube-sheets-server,Sheets,googleapis,yes,10,2026-11-26
+npm,@iflow-mcp/systemprompt-mcp-gmail,ejb503/systemprompt-mcp-gmail,npm:systemprompt-mcp-gmail,Gmail,google-auth-library;googleapis,yes,10,2026-11-26
+npm,@imenam/gmail-organizer-mcp,matthieu-pesnot-pin/gmail-helper-mcp,npm:@imenam/gmail-organizer-mcp,Gmail,google-auth-library;googleapis,no,22,2026-11-26
+npm,@iota-uz/sheets-mcp,iota-uz/sheets-mcp,npm:@iota-uz/sheets-mcp,Sheets,googleapis,no,30,2026-11-26
+npm,@isaacphi/mcp-gdrive,isaacphi/mcp-gdrive,npm:@isaacphi/mcp-gdrive,Drive;Sheets,@google-cloud/local-auth;googleapis,no,487,2026-11-26
+npm,@jaingxyz/personal-gmail-mcp,jaingxyz/personal-gmail-mcp,npm:@jaingxyz/personal-gmail-mcp,Gmail;Calendar,googleapis,no,18,2026-11-26
+npm,@jbctechsolutions/mcp-google-workspace,jbctechsolutions/mcp-google-workspace,npm:@jbctechsolutions/mcp-google-workspace,Gmail;Several products,@google-cloud/local-auth;google-auth-library;googleapis,no,11,2026-11-26
+npm,@jdickey1/mcp-gmail,jdickey1/claude-skills,npm:@jdickey1/mcp-gmail,Gmail,googleapis,no,21,2026-11-26
+npm,@jessicaoy89/gmail-mcp,jenny-ouyang/gmail-mcp-server,npm:gmail-mcp-multiauth,Gmail,google-auth-library;googleapis,no,6,2026-11-26
+npm,@jo3zik/google-calendar-mcp,nspady/google-calendar-mcp,npm:@cocal/google-calendar-mcp,Calendar,google-auth-library;googleapis,no,9,2026-11-26
+npm,@jo3zik/google-drive-mcp,jo3zik/google-drive-mcp,npm:@jo3zik/google-drive-mcp,Drive;Sheets;Docs;Slides;Several products,google-auth-library;googleapis,no,36,2026-11-26
+npm,@jrg/mcp-google-slides,,npm:@jrg/mcp-google-slides,Slides,googleapis,no,11,2026-11-26
+npm,@khoinguyen2002/doc-mcp,,npm:@khoinguyen2002/doc-mcp,Drive;Docs,googleapis,no,40,2026-11-26
+npm,@klodr/gmail-mcp,klodr/gmail-mcp,npm:@klodr/gmail-mcp,Gmail,google-auth-library;googleapis,no,762,2026-11-26
+npm,@lmdat/google-sheets-oauth-mcp,,npm:@lmdat/google-sheets-oauth-mcp,Sheets,google-auth-library,no,21,2026-11-26
+npm,@marlinjai/email-mcp,marlinjai/email-mcp,npm:@marlinjai/email-mcp,Gmail,google-auth-library;googleapis,no,288,2026-11-26
+npm,@mcp-z/mcp-drive,mcp-z/mcp-drive,npm:@mcp-z/mcp-drive,Drive;Several products,@googleapis/drive,no,5853,2026-11-26
+npm,@mcp-z/mcp-gmail,mcp-z/mcp-gmail,npm:@mcp-z/mcp-gmail,Gmail;Sheets,@googleapis/gmail,no,3556,2026-11-26
+npm,@mcp-z/mcp-sheets,mcp-z/mcp-sheets,npm:@mcp-z/mcp-sheets,Sheets,@googleapis/drive;@googleapis/sheets,no,1556,2026-11-26
+npm,@mcpflow.io/mcp-google-tasks-mcp-server,,npm:@mcpflow.io/mcp-google-tasks-mcp-server,Tasks,@google-cloud/local-auth;googleapis,no,9,2026-11-26
+npm,@mindstone/mcp-server-google-workspace,mindstone/mcp-servers,npm:@mindstone/mcp-server-google-workspace,Gmail;Several products,google-auth-library;googleapis,no,1823,2026-11-26
+npm,@mjamei/gmail-mcp,mjamei/gmail-mcp,npm:@gongrzhe/server-gmail-autoauth-mcp,Gmail,google-auth-library;googleapis,no,51,2026-11-26
+npm,@monsoft/mcp-gmail,monsoft-solutions/model-context-protocols,npm:@gongrzhe/server-gmail-autoauth-mcp,Gmail,google-auth-library;googleapis,no,60,2026-11-26
+npm,@move32/mcp-server-drive,move-32/mcp-server-drive,npm:@move32/mcp-server-drive,Drive;Docs,google-auth-library;googleapis,no,18,2026-11-26
+npm,@mseep/google-slides-mcp,bohachu/botrun-google-slides-mcp,npm:@mseep/google-slides-mcp,Slides,googleapis,yes,14,2026-11-26
+npm,@mseep/mcp-gdrive,isaacphi/mcp-gdrive,npm:@isaacphi/mcp-gdrive,Drive;Sheets,@google-cloud/local-auth;googleapis,yes,7,2026-11-26
+npm,@mseep/mcp-gmail,cablate/mcp-gmail,npm:@cablate/mcp-gmail,Gmail,google-auth-library;googleapis,yes,9,2026-11-26
+npm,@mseep/mcp-gsheets-server,,npm:@mseep/mcp-gsheets-server,Sheets,googleapis,yes,9,2026-11-26
+npm,@mseep/systemprompt-mcp-gmail,ejb503/systemprompt-mcp-gmail,npm:systemprompt-mcp-gmail,Gmail,google-auth-library;googleapis,yes,8,2026-11-26
+npm,@muhammadnoman7600/mcp-google-calendar,,npm:@tobedoit/google-calendar-mcp,Calendar,googleapis,no,7,2026-11-26
+npm,@n24q02m/workspace,n24q02m/workspace,npm:@n24q02m/workspace,Gmail;Several products,google-auth-library;googleapis,no,2439,2026-11-26
+npm,@naotaka/google-calendar-mcp,naotaka3/google-calendar-mcp,npm:@takumi0706/google-calendar-mcp,Calendar,googleapis,no,17,2026-11-26
+npm,@ndev-hoster/calendar-mcp,,npm:@ndev-hoster/calendar-mcp,Several products,googleapis,no,34,2026-11-26
+npm,@ndev-hoster/chat-mcp,,npm:@ndev-hoster/chat-mcp,Several products,googleapis,no,29,2026-11-26
+npm,@ndev-hoster/docs-mcp,,npm:@ndev-hoster/docs-mcp,Several products,googleapis,no,28,2026-11-26
+npm,@ndev-hoster/drive-mcp,,npm:@ndev-hoster/drive-mcp,Several products,googleapis,no,36,2026-11-26
+npm,@ndev-hoster/gmail-mcp,,npm:@ndev-hoster/gmail-mcp,Gmail;Several products,googleapis,no,30,2026-11-26
+npm,@ndev-hoster/people-mcp,,npm:@ndev-hoster/people-mcp,Several products,googleapis,no,27,2026-11-26
+npm,@ndev-hoster/sheets-mcp,,npm:@ndev-hoster/sheets-mcp,Several products,googleapis,no,29,2026-11-26
+npm,@ndev-hoster/slides-mcp,,npm:@ndev-hoster/slides-mcp,Several products,googleapis,no,26,2026-11-26
+npm,@ndev-hoster/universal-search-mcp,,npm:@ndev-hoster/universal-search-mcp,Several products,googleapis,no,31,2026-11-26
+npm,@nova-mind-cloud/google-workspace-mcp,nova-mind-cloud/google-workspace-mcp,npm:@nova-mind-cloud/google-workspace-mcp,Several products,googleapis,no,13,2026-11-26
+npm,@olaservo/server-gmail-autoauth-mcp,olaservo/server-gmail-mcp,npm:@olaservo/server-gmail-autoauth-mcp,Gmail,googleapis,no,62,2026-11-26
+npm,@oppie-ai/mcp-gdrive,oppieai/mcp-servers,npm:@oppie-ai/mcp-gdrive,Drive,googleapis,no,7,2026-11-26
+npm,@oppie-ai/mcp-google-calendar,oppieai/google-calendar-mcp,npm:@cocal/google-calendar-mcp,Calendar,google-auth-library;googleapis,no,7,2026-11-26
+npm,@oskarengl/google-tasks-mcp,oskarengl/google-tasks-mcp,npm:@oskarengl/google-tasks-mcp,Tasks,google-auth-library,no,32,2026-11-26
+npm,@osva-ai/connector-gmail,osva-ai/osva-connectors,npm:@osva-ai/connector-google-drive,Gmail;Several products,google-auth-library,no,13,2026-11-26
+npm,@osva-ai/connector-google-calendar,osva-ai/osva-connectors,npm:@osva-ai/connector-google-drive,Calendar,google-auth-library,no,22,2026-11-26
+npm,@osva-ai/connector-google-drive,osva-ai/osva-connectors,npm:@osva-ai/connector-google-drive,Drive,google-auth-library,no,24,2026-11-26
+npm,@osva-ai/connector-google-sheets,osva-ai/osva-connectors,npm:@osva-ai/connector-google-drive,Sheets,google-auth-library,no,21,2026-11-26
+npm,@outfeedai/gmail-multi-mcp,,npm:@outfeedai/gmail-multi-mcp,Gmail,@googleapis/gmail;google-auth-library,no,20,2026-11-26
+npm,@overlay-one/google-calendar-mcp-server,,npm:@cocal/google-calendar-mcp,Calendar,@google-cloud/local-auth;google-auth-library;googleapis,no,26,2026-11-26
+npm,@overlay-one/google-tasks-mcp-server,overlay-one/google-tasks-mcp-server,npm:@overlay-one/google-tasks-mcp-server,Tasks,google-auth-library;googleapis,no,18,2026-11-26
+npm,@pablosr/mcp-google-calendar,pablosr06/mcp-google-calendar,npm:@pablosr/mcp-google-calendar,Calendar,@google-cloud/local-auth;googleapis,no,21,2026-11-26
+npm,@pantareh/mcp-gdrive-sa,,npm:@pantareh/mcp-gdrive-sa,Drive,googleapis,no,27,2026-11-26
+npm,@paytience/google-calendar-mcp,paytience/google-calendar-mcp,npm:@paytience/google-calendar-mcp,Calendar;Several products,googleapis,no,12,2026-11-26
+npm,@peakmojo/mcp-server-headless-gmail,,npm:@peakmojo/mcp-server-headless-gmail,Gmail,googleapis,no,13,2026-11-26
+npm,@pegasusheavy/google-mcp,pegasusheavy/google-mcp,npm:@pegasusheavy/google-mcp,Gmail;Drive;Calendar;Sheets;Docs;Slides;Chat;Tasks;Several products,googleapis,no,95,2026-11-26
+npm,@piotr-agier/google-drive-mcp,piotr-agier/google-drive-mcp,npm:@piotr-agier/google-drive-mcp,Drive;Sheets;Docs;Slides;Several products,google-auth-library;googleapis,no,5360,2026-11-26
+npm,@pmuir-solo/google-docs-mcp,pmuir/google-docs-mcp,npm:@pmuir-solo/google-docs-mcp,Drive;Docs,google-auth-library;googleapis,no,15,2026-11-26
+npm,@pouyanafisi/gmail-mcp,pouyanafisi/gmail-mcp,npm:@pouyanafisi/gmail-mcp,Gmail,google-auth-library;googleapis,no,34,2026-11-26
+npm,@pouyanafisi/googledrive-mcp,pouyanafisi/gdrive-mcp,npm:@pouyanafisi/googledrive-mcp,Drive;Sheets;Docs;Slides;Several products,google-auth-library;googleapis,no,60,2026-11-26
+npm,@presto-ai/google-workspace-mcp,jrenaldi79/google-workspace-mcp,npm:@presto-ai/google-workspace-mcp,Gmail;Several products,@google-cloud/local-auth;@googleapis/docs;@googleapis/drive;google-auth-library;googleapis,no,444,2026-11-26
+npm,@prmichaelsen/google-calendar-mcp,prmichaelsen/calendar-mcp-server,npm:@prmichaelsen/google-calendar-mcp,Gmail;Calendar,googleapis,no,31,2026-11-26
+npm,@procedure-tech/mcp-google,bkbaheti/google-multi-account-mcp,npm:@procedure-tech/mcp-google,Gmail,googleapis,no,55,2026-11-26
+npm,@procyon-creative/google-mcp,procyon-creative/google-mcp,npm:@procyon-creative/google-mcp,Drive;Several products,@google-cloud/local-auth,no,11,2026-11-26
+npm,@quinnjr/gmail-mcp,quinnjr/gmail-mcp,npm:@quinnjr/gmail-mcp,Gmail,googleapis,no,13,2026-11-26
+npm,@quinnjr/google-mcp,quinnjr/google-mcp,npm:@pegasusheavy/google-mcp,Gmail;Drive;Calendar;Sheets;Docs;Slides;Chat;Tasks;Several products,googleapis,no,11,2026-11-26
+npm,@razroo/gmail-mcp,agent-pattern-labs/gmail-mcp,npm:@shinzolabs/gmail-mcp,Gmail,google-auth-library;googleapis,no,28,2026-11-26
+npm,@robinson_ai_systems/robinsons-toolkit-mcp,,npm:@robinson_ai_systems/robinsons-toolkit-mcp,Several products,googleapis,no,75,2026-11-26
+npm,@sadorus90/mcp-gdrive,isaacphi/mcp-gdrive,npm:@isaacphi/mcp-gdrive,Drive;Sheets,@google-cloud/local-auth;googleapis,no,6,2026-11-26
+npm,@scottie-will/google-tasks-mcp,scottie-will/google-tasks-mcp,npm:@scottie-will/google-tasks-mcp,Tasks,google-auth-library;googleapis,no,49,2026-11-26
+npm,@sekora/document-search-mcp,,npm:@sekora/document-search-mcp,Drive,google-auth-library;googleapis,no,15,2026-11-26
+npm,@senchabrew/google-sheets-mcp,shivaduke28/google-mcp,npm:@shivaduke28/google-sheets-mcp,Sheets,@googleapis/drive;@googleapis/sheets,no,11,2026-11-26
+npm,@senchabrew/google-slides-mcp,shivaduke28/google-mcp,npm:@shivaduke28/google-sheets-mcp,Slides,@googleapis/drive;@googleapis/slides,no,10,2026-11-26
+npm,@sheetsmcp/server,atc07/sheets-mcp,npm:@sheetsmcp/server,Sheets,@googleapis/sheets;google-auth-library,no,145,2026-11-26
+npm,@shinzolabs/gmail-mcp,shinzo-labs/gmail-mcp,npm:@shinzolabs/gmail-mcp,Gmail,google-auth-library;googleapis,no,610,2026-11-26
+npm,@shivaduke28/google-calendar-mcp,shivaduke28/google-mcp,npm:@shivaduke28/google-sheets-mcp,Calendar,@googleapis/calendar,no,24,2026-11-26
+npm,@shivaduke28/google-sheets-mcp,shivaduke28/google-mcp,npm:@shivaduke28/google-sheets-mcp,Sheets,@googleapis/drive;@googleapis/sheets,no,405,2026-11-26
+npm,@slv-npm/google-sheets-mcp-server,,npm:@slv-npm/google-sheets-mcp-server,Sheets,googleapis,no,17,2026-11-26
+npm,@sowonai/mcp-gmail,sowonlabs/mcp-servers,npm:@sowonai/mcp-google-drive,Gmail,@google-cloud/local-auth;googleapis,no,14,2026-11-26
+npm,@sowonai/mcp-google-drive,sowonlabs/mcp-servers,npm:@sowonai/mcp-google-drive,Drive,@google-cloud/local-auth;googleapis,no,19,2026-11-26
+npm,@spark-apps/gmail-manager-mcp,muammar-yacoob/gmail-manager-mcp,npm:@spark-apps/gmail-manager-mcp,Gmail,google-auth-library;googleapis,no,28,2026-11-26
+npm,@starfysh/gdrive-mcp,starfysh-tech/gdrive-mcp,npm:@starfysh/gdrive-mcp,Drive;Sheets;Docs,google-auth-library;googleapis,no,290,2026-11-26
+npm,@striderlabs/mcp-gcal,,npm:@striderlabs/mcp-gcal,Calendar,googleapis,no,10,2026-11-26
+npm,@striderlabs/mcp-gmail,striderlabs/mcp-gmail,npm:@striderlabs/mcp-gmail,Gmail,googleapis,no,37,2026-11-26
+npm,@sudomcp/google-calendar-mcp,nspady/google-calendar-mcp,npm:@cocal/google-calendar-mcp,Calendar,@google-cloud/local-auth;google-auth-library;googleapis,no,10,2026-11-26
+npm,@suncreation/mcp-google-docs,,npm:@suncreation/mcp-google-docs,Drive;Sheets;Docs,google-auth-library;googleapis,no,380,2026-11-26
+npm,@supercorp/gmail-mcp,supercorp-ai/gmail-mcp,npm:@supercorp/gmail-mcp,Gmail,google-auth-library;googleapis,no,94,2026-11-26
+npm,@symbolstar/gmail-mcp,symbolstar/gmail-mcp,npm:@symbolstar/gmail-mcp,Gmail,googleapis,no,12,2026-11-26
+npm,@t.miyano/mcp-google-calendar,,npm:@t.miyano/mcp-google-calendar,Calendar,googleapis,no,10,2026-11-26
+npm,@takiguchi-yu/google-workspace-mcp-server,takiguchi-yu/google-workspace-mcp-server,npm:@takiguchi-yu/google-workspace-mcp-server,Several products,@google-cloud/local-auth;google-auth-library;googleapis,no,148,2026-11-26
+npm,@takumi0706/google-calendar-mcp,takumi0706/google-calendar-mcp,npm:@takumi0706/google-calendar-mcp,Calendar,google-auth-library;googleapis,no,163,2026-11-26
+npm,@teamsparta/mcp-server-google-calendar,,npm:mcp-google-calendar,Calendar,googleapis,no,37,2026-11-26
+npm,@techsend/gmail-mcp-server,techsend/gmail-mcp-server,npm:@techsend/gmail-mcp-server,Gmail,@google-cloud/local-auth;googleapis,no,20,2026-11-26
+npm,@toantran201/mcp-google-sheets,,npm:@toantran201/mcp-google-sheets,Sheets,google-auth-library;googleapis,no,54,2026-11-26
+npm,@tobedoit/google-calendar-mcp,tobedoit/gcalendar-mcp,npm:@tobedoit/google-calendar-mcp,Calendar,googleapis,no,38,2026-11-26
+npm,@todoforai/server-gmail-autoauth-mcp,gongrzhe/server-gmail-autoauth-mcp,npm:@gongrzhe/server-gmail-autoauth-mcp,Gmail,google-auth-library;googleapis,no,20,2026-11-26
+npm,@us-all/google-drive-mcp,us-all/google-drive-mcp-server,npm:@us-all/google-drive-mcp,Drive;Sheets;Slides;Several products,googleapis,no,639,2026-11-26
+npm,@usejunior/provider-gmail,usejunior/email-agent-mcp,npm:@usejunior/provider-gmail,Gmail,@googleapis/gmail;google-auth-library,no,621,2026-11-26
+npm,@vic08/mcp-google-sheets-advanced,vic08/mcp-google-sheets-advanced,npm:@vic08/mcp-google-sheets-advanced,Sheets,@googleapis/sheets;googleapis,no,6,2026-11-26
+npm,@west10tech/gsuite-mcp,w-10-m/gsuite,npm:@west10tech/gsuite-mcp,Gmail;Drive;Calendar;Several products,google-auth-library,no,10,2026-11-26
+npm,@whizzy/mcp-sheets,,npm:@whizzy/mcp-sheets,Sheets,googleapis,no,8,2026-11-26
+npm,@wrtnlabs/connector-google-slides,wrtnlabs/connectors,npm:@wrtnlabs/connector-google-slides,Slides,googleapis,no,44,2026-11-26
+npm,@xalia/mcp-gdrive,general-intelligence-labs/mcp-gdrive,npm:@isaacphi/mcp-gdrive,Drive;Sheets,@google-cloud/local-auth;google-auth-library;googleapis,no,5,2026-11-26
+npm,@xingyuchen/email-mcp,guangxiangdebizi/email-mcp,npm:@xingyuchen/email-mcp,Gmail,googleapis,no,8,2026-11-26
+npm,@xmqywxkris/google-sheets-mcp,,npm:@xmqywxkris/google-sheets-mcp,Sheets,googleapis,no,14,2026-11-26
+npm,@yeyo11/google-docs-mcp,yeyo11/google-docs-mcp,npm:@yeyo11/google-docs-mcp,Drive;Docs,google-auth-library;googleapis,no,74,2026-11-26
+npm,@yybd/multi-mail-mcp,yybd/multi-mail-mcp,npm:@yybd/multi-mail-mcp,Gmail;Calendar,@googleapis/calendar;@googleapis/gmail,no,137,2026-11-26
+npm,@zion.cloud/mcp-google-calendar,v01t/mcp-google-calendar,npm:@cablate/mcp-google-calendar,Calendar,@google-cloud/local-auth;googleapis,no,8,2026-11-26
+npm,adw-google-mcp,arkady-dymkov/google-drive-mcp,npm:adw-google-mcp,Gmail;Drive;Calendar;Sheets;Docs;Slides;Chat;Several products,google-auth-library;googleapis,no,59,2026-11-26
+npm,aegaea-drive-mcp,camerhann/aegaea-drive-mcp-fixed,npm:@piotr-agier/google-drive-mcp,Drive;Sheets;Docs;Slides;Several products,@google-cloud/local-auth;google-auth-library;googleapis,no,8,2026-11-26
+npm,agenda-mcp-google-workspace,seu-usuario/agenda-mcp,npm:agenda-mcp-google-workspace,Gmail;Several products,@google-cloud/local-auth;googleapis,no,9,2026-11-26
+npm,aibus-goo-mcp,yes-ceramics/aibus-goo-mcp,npm:aibus-goo-mcp,Gmail,googleapis,no,15,2026-11-26
+npm,akeinhell-google-sheets-mcp,,npm:akeinhell-google-sheets-mcp,Drive;Sheets,googleapis,no,10,2026-11-26
+npm,appostle-google-mcp,,npm:appostle-google-mcp,Gmail;Drive;Sheets;Docs,@googleapis/calendar;@googleapis/docs;@googleapis/drive;@googleapis/gmail;@googleapis/script;@googleapis/sheets;google-auth-library,no,17,2026-11-26
+npm,brainhub-mcp,qianh/ai-session-mcp,npm:brainhub-mcp,Drive,googleapis,no,34,2026-11-26
+npm,claude-channel-google-chat,techdivision-rnd/claude-channel-google-chat,npm:claude-channel-google-chat,Chat;Several products,googleapis,no,42,2026-11-26
+npm,cloud-memory-mcp,jwseok0727/cloud-memory-mcp,npm:cloud-memory-mcp,Drive,googleapis,no,12,2026-11-26
+npm,connected-workspace-mcp,deepakkamboj/connected-workspace-mcp,npm:connected-workspace-mcp,Gmail;Drive;Calendar;Sheets;Tasks,googleapis,no,17,2026-11-26
+npm,custom-gmail-mcp,,npm:custom-gmail-mcp,Gmail,googleapis,no,10,2026-11-26
+npm,edu-workspace-mcp,kimmahone/edu-workspace-mcp,npm:edu-workspace-mcp,Docs;Several products,google-auth-library;googleapis,no,36,2026-11-26
+npm,froggo-mission-control,proffroggo/froggo-mission-control,npm:froggo-mission-control,Gmail,googleapis,no,247,2026-11-26
+npm,g-krusch,,npm:g-krusch,Gmail;Drive;Calendar;Docs;Several products,googleapis,no,849,2026-11-26
+npm,gdocs-mcp,apurwa/gdocs-mcp,npm:gdocs-mcp,Sheets;Docs;Several products,googleapis,no,28,2026-11-26
+npm,gdrive-mcp,benjamine/gdrive-mcp,npm:gdrive-mcp,Drive;Docs,googleapis,no,25,2026-11-26
+npm,gg-workspace-mcp,tannht/gg-workspace-mcp,npm:gg-workspace-mcp,Gmail;Several products,googleapis,no,13,2026-11-26
+npm,gmail-mcp-cli,oyeakhill/gmail-mcp-cli,npm:gmail-mcp-cli,Gmail,google-auth-library;googleapis,no,38,2026-11-26
+npm,gmail-mcp-lib,,npm:gmail-mcp-lib,Gmail,google-auth-library;googleapis,no,8,2026-11-26
+npm,gmail-mcp-multiauth,jenny-ouyang/gmail-mcp-server,npm:gmail-mcp-multiauth,Gmail,google-auth-library;googleapis,no,47,2026-11-26
+npm,gmail-mcp-server,,npm:gmail-mcp-server,Gmail,googleapis,no,150,2026-11-26
+npm,gmail-mcp-service,,npm:gmail-mcp-service,Gmail,google-auth-library;googleapis,no,7,2026-11-26
+npm,gmail-multi-mcp,dtaveeva/gmail-multi-mcp,npm:gmail-multi-mcp,Gmail,@googleapis/gmail;google-auth-library,no,7,2026-11-26
+npm,gmail-sender-mcp-server,,npm:gmail-sender-mcp-server,Gmail,googleapis,no,7,2026-11-26
+npm,gmail-tidy-mcp,imkath/gmail-tidy-mcp,npm:gmail-tidy-mcp,Gmail,googleapis,no,91,2026-11-26
+npm,gmail-workspace-mcp-server,,npm:gmail-workspace-mcp-server,Gmail,google-auth-library,no,121,2026-11-26
+npm,gmcp,johnie/gmcp,npm:gmcp,Gmail;Several products,@googleapis/calendar;@googleapis/gmail;google-auth-library,no,16,2026-11-26
+npm,google-calendar-mcp,,npm:google-calendar-mcp,Calendar,googleapis,no,67,2026-11-26
+npm,google-calendar-mcp-server,pranavmanoj/google-calendar-mcp,pypi:mcp-calendar-python,Calendar,googleapis,no,11,2026-11-26
+npm,google-calendar-workspace-mcp-server,,npm:google-calendar-workspace-mcp-server,Calendar,google-auth-library,no,80,2026-11-26
+npm,google-chat-mcp,mohn93/google-chat-mcp,npm:google-chat-mcp,Chat,google-auth-library;googleapis,no,35,2026-11-26
+npm,google-docs-mcp,,npm:google-docs-mcp,Docs,google-auth-library;googleapis,no,41,2026-11-26
+npm,google-docs-workspace-mcp-server,,npm:google-docs-workspace-mcp-server,Docs,google-auth-library,no,69,2026-11-26
+npm,google-drive-mcp-lib,appler1009/google-drive-mcp-lib,npm:google-drive-mcp-lib,Drive,google-auth-library;googleapis,no,11,2026-11-26
+npm,google-drive-mcp-readonly,piotr-agier/google-drive-mcp,npm:@piotr-agier/google-drive-mcp,Drive;Sheets;Docs;Slides;Several products,@google-cloud/local-auth;google-auth-library;googleapis,no,19,2026-11-26
+npm,google-mcp,vakharwalad23/google-mcp,npm:@dav23/google-mcp,Gmail,googleapis,no,29,2026-11-26
+npm,google-mcp-suite,simiancraft/google-mcp-suite,npm:google-mcp-suite,Gmail;Drive;Calendar;Sheets;Docs;Several products,@googleapis/calendar;@googleapis/docs;@googleapis/drive;@googleapis/gmail;@googleapis/sheets;google-auth-library,no,206,2026-11-26
+npm,google-services-mcp,singlebarrellabs/google-services-mcp,npm:google-services-mcp,Gmail;Drive;Calendar;Sheets;Docs;Several products,googleapis,no,2196,2026-11-26
+npm,google-sheet-mcp,we2go/google-mcp,npm:google-sheet-mcp,Sheets;Docs,googleapis,no,138,2026-11-26
+npm,google-sheets-mcp-server-configurable,jorge-espinosa/google-sheets-mcp-server,npm:google-sheets-mcp-server-configurable,Sheets,google-auth-library;googleapis,no,8,2026-11-26
+npm,google-tasks-mcp,justerlex/google-tasks-mcp,npm:google-tasks-mcp,Tasks,@google-cloud/local-auth;@googleapis/tasks,no,41,2026-11-26
+npm,google-tools-mcp,karthikcsq/google-tools-mcp,npm:google-tools-mcp,Gmail;Drive;Calendar;Sheets;Docs;Several products,@googleapis/calendar;@googleapis/docs;@googleapis/drive;@googleapis/forms;@googleapis/gmail;@googleapis/script;@googleapis/serviceusage;@googleapis/sheets;@googleapis/slides;@googleapis/tasks;google-auth-library,no,170,2026-11-26
+npm,google-workspace-admin-mcp,singlebarrellabs/google-workspace-admin-mcp,npm:google-workspace-admin-mcp,Several products,googleapis,no,1751,2026-11-26
+npm,google-workspace-api-mcp,,npm:google-workspace-api-mcp,Drive;Sheets;Docs;Several products,googleapis,no,16,2026-11-26
+npm,google-workspace-mcp,pm990320/google-workspace-mcp,npm:google-workspace-mcp,Gmail;Several products,google-auth-library;googleapis,no,526,2026-11-26
+npm,google-workspace-mcp-dg,diegoalgg88/google-workspace-mcp,npm:google-workspace-mcp-dg,Gmail;Several products,googleapis,no,26,2026-11-26
+npm,google-workspace-mcp-server,nityeshaga/google-workspace-mcp-server,npm:google-workspace-mcp-server,Gmail;Drive;Sheets;Docs;Several products,google-auth-library;googleapis,no,17,2026-11-26
+npm,gsheets-mcp,dmytro-bondarenko/gsheets-mcp,npm:gsheets-mcp,Drive;Sheets,@googleapis/drive;@googleapis/sheets;google-auth-library,no,265,2026-11-26
+npm,gsuite-mcp,,npm:gsuite-mcp,Gmail;Drive;Calendar;Sheets;Docs;Several products,google-auth-library;googleapis,no,18,2026-11-26
+npm,hypermail-mcp,hypersimple-ch/hypermail-mcp,npm:hypermail-mcp,Gmail;Several products,google-auth-library;googleapis,no,120,2026-11-26
+npm,koder-sheets-mcp,,npm:koder-sheets-mcp,Drive;Sheets,googleapis,no,16,2026-11-26
+npm,kushki-google-workspace-mcp,kuhski-ai/sales-google-workspace-mcp,npm:kushki-google-workspace-mcp,Gmail;Drive;Calendar;Sheets;Docs;Slides;Several products,@google-cloud/local-auth;googleapis,no,99,2026-11-26
+npm,local-gmail-finance-mcp,,npm:local-gmail-finance-mcp,Gmail,googleapis,no,9,2026-11-26
+npm,mailbots-mcp,mnease/mailbots-mcp,npm:mailbox-mcp,Gmail,googleapis,no,28,2026-11-26
+npm,mailbox-mcp,jgalea/mailbox-mcp,npm:mailbox-mcp,Gmail,googleapis,no,182,2026-11-26
+npm,mailwarden,csitte/mailwarden,npm:mailwarden,Gmail,@googleapis/gmail;google-auth-library,no,882,2026-11-26
+npm,mcp-drive-google,,npm:mcp-drive-google,Drive,googleapis,no,23,2026-11-26
+npm,mcp-gdocs,iamtemazhe/mcp-gdocs,npm:mcp-gdocs,Drive;Docs,google-auth-library;googleapis,no,152,2026-11-26
+npm,mcp-gdrive,,npm:@isaacphi/mcp-gdrive,Drive;Sheets,@google-cloud/local-auth;googleapis,no,22,2026-11-26
+npm,mcp-gdrive-enhanced-markov,markov_kernel/mcp-gdrive-enhanced,npm:mcp-gdrive-enhanced-markov,Drive;Sheets,@google-cloud/local-auth;googleapis,no,72,2026-11-26
+npm,mcp-gdrive-fixed,ysl1016/mcp-gdrive,npm:mcp-gdrive-fixed,Drive;Sheets,@google-cloud/local-auth;googleapis,no,9,2026-11-26
+npm,mcp-gdrive-workspace,fujiyama/mcp-gdrive-workspace,npm:mcp-gdrive-workspace,Drive;Sheets;Docs;Slides;Several products,googleapis,no,7,2026-11-26
+npm,mcp-google,199-mcp/mcp-google,npm:mcp-google,Gmail;Calendar;Several products,@google-cloud/local-auth;google-auth-library;googleapis,no,88,2026-11-26
+npm,mcp-google-calendar,am2rican5/mcp-google-calendar,npm:mcp-google-calendar,Calendar,@google-cloud/local-auth;googleapis,no,149,2026-11-26
+npm,mcp-google-calendar-plus,199-biotechnologies/mcp-google-calendar-plus,npm:mcp-google-calendar-plus,Calendar,@google-cloud/local-auth;google-auth-library;googleapis,no,22,2026-11-26
+npm,mcp-google-docs,,npm:mcp-google-docs,Drive;Sheets;Docs,googleapis,no,62,2026-11-26
+npm,mcp-google-drive,longtran2404/mcp-google-drive,npm:mcp-google-drive,Drive,googleapis,no,1417,2026-11-26
+npm,mcp-google-drive-server,,npm:mcp-google-drive-server,Drive,@google-cloud/local-auth;google-auth-library;googleapis,no,5,2026-11-26
+npm,mcp-google-multi,bakissation/mcp-google-multi,npm:mcp-google-multi,Gmail;Drive;Calendar;Sheets;Docs;Tasks;Several products,@googleapis/admin;@googleapis/analyticsadmin;@googleapis/analyticsdata;@googleapis/calendar;@googleapis/chat;@googleapis/docs;@googleapis/drive;@googleapis/forms;@googleapis/gmail;@googleapis/meet;@googleapis/people;@googleapis/searchconsole;@googleapis/sheets;@googleapis/slides;@googleapis/tasks;@googleapis/webmasters,no,2494,2026-11-26
+npm,mcp-google-reader,hongtien1310/mcp-google-reader,npm:mcp-google-reader,Sheets;Docs,googleapis,no,10,2026-11-26
+npm,mcp-google-sheets,filipptrigub/mcp-google-sheets,npm:mcp-google-sheets,Drive;Sheets,google-auth-library;googleapis,no,483,2026-11-26
+npm,mcp-google-sheets-full,moooonad/mcp-google-sheets-full,npm:mcp-google-sheets-full,Drive;Sheets,googleapis,no,98,2026-11-26
+npm,mcp-google-sheets-server,longtran2404/mcp-google-sheets,npm:mcp-google-sheets-server,Sheets,google-auth-library;googleapis,no,25,2026-11-26
+npm,mcp-google-slides,nitaiaharoni1/google-slides-mcp,npm:mcp-google-slides,Slides,googleapis,no,38,2026-11-26
+npm,mcp-google-workspace,vsf-tts/ai-platform-a,npm:mcp-google-workspace,Gmail;Drive;Calendar;Sheets;Several products,googleapis,no,27,2026-11-26
+npm,mcp-google-workspace-server,,npm:mcp-google-workspace-server,Gmail;Several products,@google-cloud/local-auth;googleapis,no,7,2026-11-26
+npm,mcp-googletasks-vrob,,npm:mcp-googletasks-vrob,Tasks,google-auth-library;googleapis,no,32,2026-11-26
+npm,mcp-gsheets,freema/mcp-gsheets,npm:mcp-gsheets,Sheets,googleapis,no,4716,2026-11-26
+npm,mcp-gsuite,,npm:@geobio/google-workspace-server,Several products,@google-cloud/local-auth;googleapis,no,14,2026-11-26
+npm,mcp-server-google-calendar,eliasuran/mcp_server_google_calendar,npm:mcp-server-google-calendar,Calendar,@google-cloud/local-auth;googleapis,no,57,2026-11-26
+npm,mcp-server-google-workspace,iskifogl/mcp-server-google-workspace,npm:mcp-server-google-workspace,Gmail;Drive;Calendar;Several products,googleapis,no,145,2026-11-26
+npm,mcp-utilities,syia-ai/mcp-utilities,npm:mcp-utilities,Gmail,google-auth-library;googleapis,no,43,2026-11-26
+npm,mimir-gmail,,npm:mimir-gmail,Gmail,google-auth-library;googleapis,no,10,2026-11-26
+npm,multi-gmail-account-mcp,psdgator/multi-gmail-account-mcp,npm:multi-gmail-account-mcp,Gmail;Calendar,@googleapis/calendar;@googleapis/gmail,no,71,2026-11-26
+npm,multi-gmail-mcp,,npm:multi-gmail-mcp,Gmail,googleapis,no,98,2026-11-26
+npm,multi-google-mcp,taimiyanis/multi-google-mcp,npm:multi-google-mcp,Gmail;Drive;Calendar;Sheets;Docs,@googleapis/calendar;@googleapis/gmail,no,17,2026-11-26
+npm,nocodia-calendar-mcp,,npm:@cocal/google-calendar-mcp,Calendar,googleapis,no,48,2026-11-26
+npm,okf-gdrive-mcp,,npm:okf-gdrive-mcp,Drive,googleapis,no,23,2026-11-26
+npm,second-brain-okf-googledrive,,npm:okf-gdrive-mcp,Drive,googleapis,no,9,2026-11-26
+npm,sheetcraft-mcp,p4rthpat3l/sheetcraft-mcp,npm:sheetcraft-mcp,Sheets;Several products,google-auth-library;googleapis,no,30,2026-11-26
+npm,systemprompt-mcp-gmail,ejb503/systemprompt-mcp-gmail,npm:systemprompt-mcp-gmail,Gmail,google-auth-library;googleapis,no,33,2026-11-26
+npm,unified-gmail-mcp,mrchevyceleb/unified-gmail-mcp,npm:unified-gmail-mcp,Gmail,googleapis,no,10,2026-11-26
+npm,yt-gmail-mcp,yentsun/gmail-mcp,npm:yt-gmail-mcp,Gmail;Drive;Calendar;Tasks,google-auth-library;googleapis,no,19,2026-11-26
+pypi,arclio-mcp-gsuite,,pypi:google-workspace-mcp,Several products,google-api-python-client;google-auth;google-auth-httplib2;google-auth-oauthlib,no,38,2026-11-26
+pypi,autoreader-gmail-mcp,,pypi:autoreader-gmail-mcp,Gmail,google-api-python-client;google-auth-httplib2;google-auth-oauthlib,no,47,2026-11-26
+pypi,barie-gmail-mcp,,pypi:barie-gmail-mcp,Gmail,google-api-python-client;google-auth;google-auth-httplib2;google-auth-oauthlib,no,54,2026-11-26
+pypi,barie-google-calendar-mcp,,pypi:barie-google-calendar-mcp,Calendar,google-api-python-client;google-auth;google-auth-oauthlib,no,37,2026-11-26
+pypi,barie-google-chat-mcp,,pypi:barie-google-chat-mcp,Chat,google-api-python-client;google-auth;google-auth-oauthlib,no,41,2026-11-26
+pypi,barie-google-docs-mcp,,pypi:barie-google-docs-mcp,Docs,google-api-python-client;google-auth;google-auth-oauthlib,no,38,2026-11-26
+pypi,barie-google-drive-mcp,,pypi:barie-google-drive-mcp,Drive,google-api-python-client;google-auth;google-auth-httplib2;google-auth-oauthlib,no,58,2026-11-26
+pypi,barie-google-sheets-mcp,,pypi:barie-google-sheets-mcp,Sheets,google-api-python-client;google-auth;google-auth-oauthlib,no,36,2026-11-26
+pypi,barie-google-slides-mcp,,pypi:barie-google-slides-mcp,Slides,google-api-python-client;google-auth;google-auth-oauthlib,no,37,2026-11-26
+pypi,barie-google-tasks-mcp,barie-ai/barie-mcps,pypi:barie-google-tasks-mcp,Tasks,google-api-python-client;google-auth;google-auth-oauthlib,no,38,2026-11-26
+pypi,calendar-mcp-server,deciduus/calendar-mcp,pypi:calendar-mcp-server,Calendar,google-api-python-client;google-auth-httplib2;google-auth-oauthlib,no,59,2026-11-26
+pypi,claude-gmail-mcp,pliablepixels/claude-gmail-mcp,pypi:claude-gmail-mcp,Gmail,google-api-python-client;google-auth;google-auth-oauthlib,no,90,2026-11-26
+pypi,clauthing-gmail-mcp,,pypi:clauthing-gmail-mcp,Gmail,google-auth-oauthlib,no,18,2026-11-26
+pypi,clovyr-workspace-mcp,taylorwilsdon/google_workspace_mcp,pypi:workspace-mcp,Gmail;Several products,google-api-python-client;google-auth-httplib2;google-auth-oauthlib,no,4,2026-11-26
+pypi,colab-drive-mcp,yummytastycode/colab-drive-mcp,pypi:colab-drive-mcp,Drive,google-api-python-client;google-auth-httplib2;google-auth-oauthlib,no,24,2026-11-26
+pypi,digestiva-gmail-mcp,,pypi:digestiva-gmail-mcp,Gmail,google-api-python-client;google-auth-httplib2;google-auth-oauthlib,no,10,2026-11-26
+pypi,drive-mcp,,pypi:drive-mcp,Drive,google-api-python-client;google-auth-httplib2;google-auth-oauthlib,no,6,2026-11-26
+pypi,fastmcp-gsuite,,pypi:mcp-gsuite,Several products,google-api-python-client;google-auth;google-auth-httplib2;google-auth-oauthlib,no,8,2026-11-26
+pypi,gcal-mcp,alduncanson/gcal-mcp,npm:@cocal/google-calendar-mcp,Calendar,google-api-python-client;google-auth;google-auth-oauthlib,no,6,2026-11-26
+pypi,gmail-attachments-mcp,zayansalman/gmail-attachments-mcp,pypi:gmail-attachments-mcp,Gmail,google-api-python-client;google-auth-httplib2;google-auth-oauthlib,no,156,2026-11-26
+pypi,gmail-blade-mcp,,pypi:gmail-blade-mcp,Gmail,google-api-python-client;google-auth-httplib2;google-auth-oauthlib,no,8,2026-11-26
+pypi,gmail-calendar-mcp,,pypi:gmail-calendar-mcp,Gmail;Calendar,google-api-python-client;google-auth;google-auth-httplib2;google-auth-oauthlib,no,11,2026-11-26
+pypi,gmail-mcp,,pypi:gmail-mcp,Gmail,google-api-python-client;google-auth-httplib2;google-auth-oauthlib,no,30,2026-11-26
+pypi,gmail-mcp-server,aniket-raskar1/my-gmail-mcp-server,pypi:gmail-mcp-server,Gmail;Calendar,google-api-python-client;google-auth-oauthlib,no,16,2026-11-26
+pypi,gmail-mcp-server-ansh,ansh-wappnet/gmail_mcp_server,pypi:gmail-mcp-server-ansh,Gmail,google-api-python-client;google-auth;google-auth-httplib2;google-auth-oauthlib,no,8,2026-11-26
+pypi,gmail-multi-user-mcp,yourorg/gmail-multi-user-mcp,pypi:gmail-multi-user-mcp,Gmail,google-api-python-client;google-auth;google-auth-oauthlib,no,8,2026-11-26
+pypi,google-accounts-mcp,snickery/google-accounts-mcp,pypi:google-accounts-mcp,Gmail,google-api-python-client;google-auth;google-auth-httplib2;google-auth-oauthlib,no,10,2026-11-26
+pypi,google-automation-mcp,,pypi:google-automation-mcp,Gmail;Several products,google-api-python-client;google-auth;google-auth-oauthlib,no,43,2026-11-26
+pypi,google-calendar-mcp,,pypi:google-calendar-mcp,Calendar,google-api-python-client;google-auth,no,24,2026-11-26
+pypi,google-calendar-mcpserver,,pypi:google-calendar-mcpserver,Calendar,google-api-python-client;google-auth;google-auth-httplib2;google-auth-oauthlib,no,14,2026-11-26
+pypi,google-docs-mcp,,pypi:google-docs-mcp,Docs,google-api-python-client;google-auth;google-auth-oauthlib,no,9,2026-11-26
+pypi,google-docs-mcp-server,gigabrainobserver/google-docs-mcp-server,pypi:google-docs-mcp-server,Docs,google-api-python-client;google-auth,no,14,2026-11-26
+pypi,google-docs-mcp-server-ahmedlaminou,ahmedlaminou/googledocsmcpserver,pypi:google-docs-mcp-server-ahmedlaminou,Docs,google-api-python-client;google-auth-httplib2;google-auth-oauthlib,no,10,2026-11-26
+pypi,google-drive-comments-mcp,zayansalman/google-drive-comments-mcp,pypi:google-drive-comments-mcp,Drive,google-api-python-client;google-auth-httplib2;google-auth-oauthlib,no,23,2026-11-26
+pypi,google-drive-files-mcp,zayansalman/google-drive-files-mcp,pypi:google-drive-files-mcp,Drive;Sheets,google-api-python-client;google-auth-httplib2;google-auth-oauthlib,no,30,2026-11-26
+pypi,google-drive-mcpserver,,npm:@cocal/google-calendar-mcp,Drive;Calendar,google-api-python-client;google-auth;google-auth-httplib2;google-auth-oauthlib,no,20,2026-11-26
+pypi,google-gmail-mcpserver,,pypi:google-gmail-mcpserver,Gmail,google-api-python-client;google-auth;google-auth-httplib2;google-auth-oauthlib,no,12,2026-11-26
+pypi,google-sheet-mcp,yourusername/mcp-google-sheet,pypi:google-sheet-mcp,Sheets,google-auth;google-auth-httplib2;google-auth-oauthlib;gspread,no,12,2026-11-26
+pypi,google-sheets-mcp,henilcalagiya/google-sheets-mcp,pypi:google-sheets-mcp,Sheets,google-api-python-client;google-auth;google-auth-httplib2;google-auth-oauthlib,no,65,2026-11-26
+pypi,google-sheets-mcp-and-skill,colindmurray/google-sheets-mcp-and-skill,pypi:google-sheets-mcp-and-skill,Sheets,google-api-python-client;google-auth;google-auth-httplib2;google-auth-oauthlib,no,16,2026-11-26
+pypi,google-sheets-mcpserver,,pypi:google-sheets-mcpserver,Sheets,google-api-python-client;google-auth;google-auth-httplib2;google-auth-oauthlib,no,8,2026-11-26
+pypi,google-tasks-mcp,,pypi:google-tasks-mcp,Tasks,google-api-python-client;google-auth;google-auth-oauthlib,no,28,2026-11-26
+pypi,google-workspace-admin-mcp,aringad/google-workspace-mcp,pypi:google-workspace-admin-mcp,Several products,google-api-python-client;google-auth,no,18,2026-11-26
+pypi,google-workspace-mcp,,pypi:google-workspace-mcp,Several products,google-api-python-client;google-auth;google-auth-httplib2;google-auth-oauthlib,no,242,2026-11-26
+pypi,google-workspace-mcp-advanced,skeptomenos/google-workspace-mcp-advanced,pypi:google-workspace-mcp-advanced,Gmail;Several products,google-api-python-client;google-auth-httplib2;google-auth-oauthlib,no,15,2026-11-26
+pypi,google-workspace-mcp-hotfix,,pypi:google-workspace-mcp,Several products,google-api-python-client;google-auth;google-auth-httplib2;google-auth-oauthlib,no,22,2026-11-26
+pypi,google-workspace-mcp-with-body-save,taylorwilsdon/google_workspace_mcp,pypi:workspace-mcp,Gmail;Several products,google-api-python-client;google-auth-httplib2;google-auth-oauthlib,no,9,2026-11-26
+pypi,google-workspace-suite-mcp,nitaiaharoni1/google-workspace-mcp,pypi:google-workspace-suite-mcp,Gmail;Several products,google-api-python-client,no,64,2026-11-26
+pypi,googlemcp,1solomonwakhungu/googlemcp,pypi:googlemcp,,google-api-python-client;google-auth;google-auth-oauthlib,no,125,2026-11-26
+pypi,gsheets-mcp,,pypi:gsheets-mcp,Sheets,google-api-python-client;google-auth-httplib2;google-auth-oauthlib,no,9,2026-11-26
+pypi,gworkspace-mcp,masapasa/google-workspace-mcp,pypi:gworkspace-mcp,Several products,google-auth;google-auth-oauthlib,no,102,2026-11-26
+pypi,hermes-google-mcp,jimmy-larsson/hermes-google,pypi:hermes-google-mcp,Gmail,google-api-python-client;google-auth;google-auth-httplib2;google-auth-oauthlib,no,115,2026-11-26
+pypi,honest-calendar-mcp,bartosz-kuc/honest-calendar-mcp,pypi:honest-calendar-mcp,Calendar,google-api-python-client;google-auth;google-auth-httplib2;google-auth-oauthlib,no,10,2026-11-26
+pypi,honest-drive-mcp,bartosz-kuc/honest-drive-mcp,pypi:honest-drive-mcp,Drive,google-api-python-client;google-auth;google-auth-oauthlib,no,8,2026-11-26
+pypi,honest-gmail-mcp,bartosz-kuc/honest-gmail-mcp,pypi:honest-gmail-mcp,Gmail,google-api-python-client;google-auth;google-auth-oauthlib,no,25,2026-11-26
+pypi,iflow-mcp_ajramos-mcp-gsuite-enhanced,ajramos/mcp-gsuite-enhanced,pypi:mseep-mcp-gsuite-enhanced,Gmail;Several products,google-api-python-client,yes,9,2026-11-26
+pypi,iflow-mcp_akchro-googlesheetsmcp,,pypi:iflow-mcp_quantum-369-gmail-server,Sheets,google-api-python-client;google-auth-httplib2;google-auth-oauthlib,yes,6,2026-11-26
+pypi,iflow-mcp_deciduus-calendar-mcp,deciduus/calendar-mcp,pypi:calendar-mcp-server,Calendar,google-api-python-client;google-auth-httplib2;google-auth-oauthlib,yes,6,2026-11-26
+pypi,iflow-mcp_giuseppe-coco-google-workspace-mcp-server,,pypi:iflow-mcp_giuseppe-coco-google-workspace-mcp-server,Several products,google-api-python-client;google-auth-oauthlib,yes,24,2026-11-26
+pypi,iflow-mcp_gmail,,pypi:iflow-mcp_gmail,Gmail,google-api-python-client;google-auth-httplib2;google-auth-oauthlib,yes,9,2026-11-26
+pypi,iflow-mcp_gmail-mcp-server,,pypi:iflow-mcp_gmail-mcp-server,Gmail,google-api-python-client;google-auth-httplib2;google-auth-oauthlib,yes,6,2026-11-26
+pypi,iflow-mcp_google-chat-mcp-server,,pypi:iflow-mcp_google-chat-mcp-server,Chat,google-api-python-client;google-auth;google-auth-httplib2;google-auth-oauthlib,yes,11,2026-11-26
+pypi,iflow-mcp_guinacio-mcp-server-google-calendar,,pypi:mcp-calendar-python,Calendar,google-api-python-client;google-auth;google-auth-httplib2;google-auth-oauthlib,yes,9,2026-11-26
+pypi,iflow-mcp_henilcalagiya_google-sheets-mcp,henilcalagiya/google-sheets-mcp,pypi:google-sheets-mcp,Sheets,google-api-python-client;google-auth;google-auth-httplib2;google-auth-oauthlib,yes,10,2026-11-26
+pypi,iflow-mcp_markuspfundstein-mcp-gsuite,,pypi:mcp-gsuite,Several products,google-api-python-client,yes,9,2026-11-26
+pypi,iflow-mcp_mcp-gsuite,,pypi:mcp-gsuite,Several products,google-api-python-client,yes,7,2026-11-26
+pypi,iflow-mcp_quantum-369-gmail-server,,pypi:iflow-mcp_quantum-369-gmail-server,Gmail,google-api-python-client;google-auth;google-auth-oauthlib,yes,11,2026-11-26
+pypi,iflow-mcp_rsc1102-google_calendar_mcp,,pypi:iflow-mcp_rsc1102-google_calendar_mcp,Calendar,google-api-python-client;google-auth;google-auth-oauthlib,yes,8,2026-11-26
+pypi,iflow-mcp_tonykipkemboi_gmail-imap-mcp,,pypi:iflow-mcp_tonykipkemboi_gmail-imap-mcp,Gmail,google-api-python-client;google-auth;google-auth-oauthlib,yes,12,2026-11-26
+pypi,iflow-mcp_workspace-mcp,taylorwilsdon/google_workspace_mcp,pypi:workspace-mcp,Gmail;Several products,google-api-python-client;google-auth-httplib2;google-auth-oauthlib,yes,3,2026-11-26
+pypi,mcp-calendar-python,tobedoit/gcalendar-mcp-python,pypi:mcp-calendar-python,Calendar,google-api-python-client;google-auth;google-auth-oauthlib,no,16,2026-11-26
+pypi,mcp-gdocs,baho73/mcp-gdocs,pypi:mcp-gdocs,Docs,google-api-python-client;google-auth-httplib2;google-auth-oauthlib,no,5,2026-11-26
+pypi,mcp-gmail,yourusername/mcp-gmail,pypi:mcp-gmail,Gmail,google-api-python-client;google-auth;google-auth-oauthlib,no,14,2026-11-26
+pypi,mcp-gmail-manager,arthjhon/mcp-gmail-manager,pypi:mcp-gmail-manager,Gmail,google-api-python-client;google-auth;google-auth-oauthlib,no,14,2026-11-26
+pypi,mcp-gmail-reader,maheidem/gmail-mcp,pypi:mcp-gmail-reader,Gmail,google-api-python-client;google-auth-httplib2;google-auth-oauthlib,no,16,2026-11-26
+pypi,mcp-google,,pypi:mcp-google,Gmail,google-api-python-client;google-auth;google-auth-httplib2,no,16,2026-11-26
+pypi,mcp-google-docs,,pypi:mcp-google-docs,Docs,google-api-python-client;google-auth;google-auth-oauthlib,no,26,2026-11-26
+pypi,mcp-google-drive,,pypi:mcp-google-drive,Drive,google-api-python-client;google-auth;google-auth-oauthlib,no,14,2026-11-26
+pypi,mcp-google-email,yourusername/mcp-gmail,pypi:mcp-gmail,Gmail,google-api-python-client;google-auth-httplib2;google-auth-oauthlib,no,10,2026-11-26
+pypi,mcp-google-gmail,mindmadelab/mcp-gmail,pypi:mcp-google-gmail,Gmail,google-api-python-client;google-auth;google-auth-oauthlib,no,108,2026-11-26
+pypi,mcp-google-sheets,xing5/mcp-google-sheets,pypi:mcp-google-sheets,Drive;Sheets,google-api-python-client;google-auth;google-auth-oauthlib,no,19733,2026-11-26
+pypi,mcp-google-sheets-extended,socar-edwin/mcp-google-sheets-extended,pypi:mcp-google-sheets-extended,Sheets,google-api-python-client;google-auth;google-auth-oauthlib,no,12,2026-11-26
+pypi,mcp-google-sheets2,rafal-one/mcp-google-sheets2,pypi:mcp-google-sheets2,Drive;Sheets,google-api-python-client;google-auth;google-auth-httplib2;google-auth-oauthlib,no,14,2026-11-26
+pypi,mcp-google-suite,adexltd/mcp-google-suite,pypi:mcp-google-suite,Several products,google-api-python-client;google-auth;google-auth-oauthlib,no,15,2026-11-26
+pypi,mcp-google-workspace,,pypi:mcp-google-workspace,Gmail;Several products,google-api-python-client,no,27,2026-11-26
+pypi,mcp-gsheets-folder,yourusername/mcp-gsheets-folder,pypi:mcp-gsheets-folder,Drive;Sheets,google-api-python-client;google-auth;google-auth-oauthlib,no,7,2026-11-26
+pypi,mcp-gsuite,,pypi:mcp-gsuite,Several products,google-api-python-client,no,423,2026-11-26
+pypi,mcp-gsuite-enhancement,isdaniel/mcp-gsuite,pypi:mcp-gsuite,Several products,google-api-python-client,no,8,2026-11-26
+pypi,mcp-gsuite-rb,,pypi:mcp-gsuite,Several products,google-api-python-client,no,7,2026-11-26
+pypi,mcp-gsuite-roman,,pypi:mcp-gsuite,Several products,google-api-python-client,no,6,2026-11-26
+pypi,mseep-mcp-google-sheets,,pypi:mcp-google-sheets,Drive;Sheets,google-api-python-client;google-auth;google-auth-oauthlib,yes,12,2026-11-26
+pypi,mseep-mcp-google-suite,adexltd/mcp-google-suite,pypi:mcp-google-suite,Several products,google-api-python-client;google-auth;google-auth-oauthlib,yes,13,2026-11-26
+pypi,mseep-mcp-gsuite,,pypi:mcp-gsuite,Several products,google-api-python-client,yes,9,2026-11-26
+pypi,mseep-mcp-gsuite-enhanced,ajramos/mcp-gsuite-enhanced,pypi:mseep-mcp-gsuite-enhanced,Gmail;Several products,google-api-python-client,yes,10,2026-11-26
+pypi,mseep-workspace-mcp,taylorwilsdon/google_workspace_mcp,pypi:workspace-mcp,Gmail;Several products,google-api-python-client;google-auth-httplib2;google-auth-oauthlib,yes,6,2026-11-26
+pypi,multi-account-gmail-mcp,cunicopia-dev/gmail-mcp,pypi:multi-account-gmail-mcp,Gmail,google-api-python-client;google-auth;google-auth-httplib2;google-auth-oauthlib,no,32,2026-11-26
+pypi,orange-mcp-google-sheets,xing5/mcp-google-sheets,pypi:mcp-google-sheets,Drive;Sheets,google-api-python-client;google-auth;google-auth-oauthlib,no,9,2026-11-26
+pypi,orange-mcp-server-headless-gmail,,pypi:orange-mcp-server-headless-gmail,Gmail,google-api-python-client;google-auth;google-auth-httplib2;google-auth-oauthlib,no,8,2026-11-26
+pypi,process-gpt-google-workspace-mcp,uengine-oss/process-gpt-base-agent-langchain-react,pypi:process-gpt-google-workspace-mcp,Drive;Several products,google-auth,no,44,2026-11-26
+pypi,puremcp-google-workspace,puremcp/google-workspace,pypi:puremcp-google-workspace,Gmail;Several products,google-api-python-client;google-auth;google-auth-httplib2;google-auth-oauthlib,no,8,2026-11-26
+pypi,slides-mcp,,pypi:slides-mcp,Slides,google-api-python-client;google-auth;google-auth-httplib2;google-auth-oauthlib,no,23,2026-11-26
+pypi,sudo-mcp-gmail,sahilyadav902/sudo-mcp-gmail,pypi:sudo-mcp-gmail,Gmail,google-api-python-client;google-auth;google-auth-oauthlib,no,7,2026-11-26
+pypi,temy-google-workspace-mcp,yardobr/mcp-google-sheets,pypi:temy-google-workspace-mcp,Sheets;Docs;Several products,google-api-python-client;google-auth;google-auth-oauthlib,no,7,2026-11-26
+pypi,verified-googledocs-mcp,michaelrobertsutton/verified-googledocs-mcp,pypi:verified-googledocs-mcp,Docs,google-api-python-client;google-auth-httplib2;google-auth-oauthlib,no,17,2026-11-26
+pypi,workos-gdrive-mcp-server,workos/workos-gdrive-mcp-server,pypi:workos-gdrive-mcp-server,Drive,google-api-python-client;google-auth,no,7,2026-11-26
+pypi,workos-gmail-mcp-server,workos/workos-gmail-mcp-server,pypi:workos-gmail-mcp-server,Gmail,google-api-python-client;google-auth,no,8,2026-11-26
+pypi,workspace-mcp,taylorwilsdon/google_workspace_mcp,pypi:workspace-mcp,Gmail;Several products,google-api-python-client;google-auth-httplib2;google-auth-oauthlib,no,71530,2026-11-26
+pypi,workspace-mcp-http,taylorwilsdon/google_workspace_mcp,pypi:workspace-mcp,Gmail;Several products,google-api-python-client;google-auth-httplib2;google-auth-oauthlib,no,3,2026-11-26
+pypi,workspace-operator-mcp,artoxem/workspace-operator,pypi:workspace-operator-mcp,Several products,google-api-python-client;google-auth-httplib2;google-auth-oauthlib,no,2184,2026-11-26
+pypi,xlsx-drive-mcp,azhang4216/xlsx-drive-mcp,pypi:xlsx-drive-mcp,Drive,google-api-python-client;google-auth-httplib2;google-auth-oauthlib,no,5,2026-11-26

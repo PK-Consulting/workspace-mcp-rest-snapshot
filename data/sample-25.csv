@@ -1,0 +1,26 @@
+source,package,repository,description
+npm,@coretext-ai/public-gsuite-mcp-d495ced0-92b0-4d0e-ad89-f27c9e31f4f9,coretext-ai/public-gsuite-mcp,mcp server with full gsuite integrations
+npm,@overlay-one/google-tasks-mcp-server,overlay-one/google-tasks-mcp-server,google tasks mcp server
+npm,@jbctechsolutions/mcp-google-workspace,jbctechsolutions/mcp-google-workspace,mcp server for google workspace — gmail read + label tools (v0.1). oauth client credentials are resolved from 1password at runtime and the refresh token is stored 0600 outside the repo; nothing is ever logged.
+npm,koder-sheets-mcp,,mcp server for google sheets and google drive
+pypi,clauthing-gmail-mcp,,"read-only gmail for llms with selective, revocable client permissions"
+npm,gsuite-mcp,,"multi-account mcp server for gmail, google calendar, google docs, google sheets, and google drive."
+npm,google-workspace-mcp-server,nityeshaga/google-workspace-mcp-server,"mcp server for google workspace apis - docs, sheets, drive, gmail, and calendar"
+npm,@lmdat/google-sheets-oauth-mcp,,"local mcp server đọc/ghi/tạo google sheets qua oauth (đại diện chính user, không cần share thủ công)."
+npm,@ndev-hoster/people-mcp,,standalone mcp server for google workspace people api v1 (agy-mcps)
+pypi,google-drive-files-mcp,zayansalman/google-drive-files-mcp,"a minimal mcp server and cli for google drive file management (move, upload, organize) and google sheets editing."
+pypi,google-accounts-mcp,snickery/google-accounts-mcp,"multi-account google mcp server: gmail, calendar, drive, tasks, and contacts"
+npm,@fadeaway-ai/gmail-mcp-server,fadeaway-ai/gmail-mcp-server,a model context protocol (mcp) server for gmail integration. this server enables ai assistants to manage gmail through natural language interactions.
+npm,@dev-hitesh-gupta/gmail-mcp-server,dev-hitesh-gupta/gmail-mcp-server,"gmail mcp server — read, send, search and manage gmail through claude using google's official api and oauth 2.0. 19 tools for emails, drafts, labels, threads, and attachments."
+npm,@antidrift/mcp-calendar,probeo-io/antidrift,"google calendar connector for antidrift — view, search, and create events"
+npm,@brainwavesio/google-docs-mcp,brainwavesio/google-docs-mcp,"mcp server for google docs, sheets, and drive integration with claude and other mcp clients"
+npm,@antidrift/mcp-google,probeo-io/antidrift,"google workspace connector for antidrift — sheets, docs, drive, gmail, calendar"
+npm,@ibarcarty/mcp-server-google-drive,ibarcarty/mcp-server-google-drive,"mcp server for google drive, google docs, google sheets, google slides, and google calendar with full read/write operations, rich markdown-to-docs formatting, theming, shared drive support, and oauth2 authentication"
+npm,@jrg/mcp-google-slides,,mcp server for google slides integration
+pypi,iflow-mcp_rsc1102-google_calendar_mcp,,an mcp server to interact with google calendar
+pypi,google-gmail-mcpserver,,a mcp server for google gmail integration.
+npm,mcp-google-multi,bakissation/mcp-google-multi,"local mcp server for google workspace (gmail, drive, calendar, sheets, docs, contacts, tasks, meet, search console, +forms/chat/admin) across multiple accounts — oauth-only, encrypted token storage, deny-by-default writes."
+pypi,drive-mcp,,mcp server for google drive and onedrive
+npm,mcp-google-calendar-plus,199-biotechnologies/mcp-google-calendar-plus,"the only mcp server for full google calendar and contacts management (create/update/delete) in claude, cursor, windsurf"
+pypi,google-workspace-mcp-hotfix,,mcp server for google workspace integration
+pypi,mseep-mcp-google-sheets,,"this mcp server integrates with your google drive and google sheets, to enable creating and modifying spreadsheets."
